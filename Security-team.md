@@ -63,4 +63,5 @@ We will occasionally take action when there are vulnerabilities outside Wagtail 
 
 Here are past examples of vulnerabilities likely affecting Wagtail websites which we’ve addressed:
 
+- [Wagtail statement on WebP vulnerability](https://wagtail.org/blog/wagtail-statement-on-webp-vulnerability/) – 2023-10-04
 - [Wagtail statement on Log4j vulnerability](https://wagtail.org/blog/log4j-statement/) – 2021-12-17
