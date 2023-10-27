@@ -288,3 +288,22 @@ Commit the changes e.g. `git commit -m "Set up release notes for 5.2"`
 Make a new PR from this branch. Core team member approval is optional.
 
 See https://github.com/wagtail/wagtail/pulls?q=is%3Apr+is%3Aclosed+in%3Atitle+housekeeping+start for past examples.
+
+## GitHub Projects for release planning
+
+We use [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects) to plan work scheduled for a specific release.
+
+To plan the work for a new release,
+
+1. Go to our template [Wagtail X.Y* release planning](https://github.com/orgs/wagtail/projects/37) and click "Use this template"
+2. Create a new copy with the appropriate name, for example, "Wagtail 23.4 release planning"
+3. Go to your copy’s settings, and set:
+  - A Short description mentioning the target month for the release.
+  - Visibility: set to Public
+  - Under Manage Access, add `@wagtail/release-sprinters` with Admin access.
+
+If moving from a previous release, you also need to:
+
+1. Transfer all the issues in the **Post-release** sprint, adding them to the new release’s "Sprint 0". Go to the GitHub Issues and Pull Requests listings, filter by project, and set all items to the new project. Then manually copy over the status and estimates.
+2. Transfer all issues in **Backlog** , adding them to the new project’s Backlog.
+2. Transfer all Notes (draft issues). This needs to be done manually.
