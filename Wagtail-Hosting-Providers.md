@@ -25,7 +25,7 @@ This encompasses the "Platform-as-a-Service" layer. This means you don't offer W
 * A button, command, or feature which automatically deploys a fully-working Python environment.
 * The ability for the customer to add a Web and/or WSGI server.
 * The ability for the customer to add a supported Django database (SQLite, MySQL, MariaDB, PostgreSQL, Oracle).
-* The ability for the customer to add media storage (i.e. recommend the user to use an AWS S3 bucket).
+* The ability for the customer to add media storage (e.g. recommend the user to use an AWS S3 bucket).
 
 ## Third Class Support
 
