@@ -57,7 +57,8 @@ The Wagtail core team are:
   - Areas of interest: overall architecture, security, backend, StreamField, modelcluster
 - Meagen Voss
   ([vossisboss](https://github.com/vossisboss))
-  - [Torchbox](https://www.torchbox.com)
+  - [Torchbox](https://www.torchbox.com), USA,
+    [UTC-4/5](https://www.timeanddate.com/time/zone/usa/new-york)
 - Naomi Morduch Toubman
   ([nmorduch](https://github.com/nmorduch))
   - [New America](https://www.newamerica.org/),
