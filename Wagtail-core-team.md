@@ -64,6 +64,9 @@ The Wagtail core team are:
     USA,
     [UTC-4/5](https://www.timeanddate.com/time/zone/usa/new-york)
   - Areas of interest: frontend, design, accessibility
+- Sævar Öfjörð Magnússon ([saevarom](https://github.com/saevarom))
+  - [Overcast](https://www.overcast.is/), Iceland, [UTC+0](https://www.timeanddate.com/worldclock/iceland/reykjavik)
+  - Areas of interest: backend, community, documentation
 - Sage Abdullah
   ([laymonage](https://github.com/laymonage))
   - [Torchbox](https://www.torchbox.com),
