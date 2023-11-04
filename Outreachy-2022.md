@@ -1,1 +1,1 @@
-See https://github.com/wagtail/outreachy/tree/main/2022.
+See [2022 in wagtail/outreachy](https://github.com/wagtail/outreachy/tree/main/2022).
