@@ -8,10 +8,6 @@ Please read the Wagtail [Code of Conduct](https://github.com/wagtail/wagtail/blo
 
 ## Popular channels
 
-### #outreachy
-
-For participants to the [Outreachy 2023 programme](https://wagtail.org/outreachy/), and anyone interested in supporting them.
-
 ### #announcements
 
 Announcements about Wagtail and related projects, from regular contributors, are posted in [#announcements](https://wagtailcms.slack.com/archives/C0K2WLTRS). Core team members automatically get access, other access is decided case by case.
@@ -32,7 +28,11 @@ For _non-support-related_ discussion about general Wagtail topics, visit the [#w
 
 Interested in contributing to Wagtail? Join [#new-contributors](https://wagtailcms.slack.com/archives/C03QEP69VEK) and review the pinned posts and bookmarks to get started.
 
-For developers participating in the Google Summer of Code program, [wagtail/gsoc Discussions](https://github.com/wagtail/gsoc/discussions) will likely be a better fit for your questions.
+For developers participating in the Google Summer of Code program, please use [wagtail/gsoc Discussions](https://github.com/wagtail/gsoc/discussions) instead.
+
+### #outreachy
+
+For participants to the [Outreachy 2023 programme](https://wagtail.org/outreachy/), and anyone interested in supporting them.
 
 ## Alternatives
 
