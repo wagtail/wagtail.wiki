@@ -52,6 +52,7 @@ Attendees:
 - How the team works
   - Initial plan: open membership, 45-min chats every two weeks to provide feedback and take actions.
   - 6 months membership
+- (Team name? Diversity and inclusion? JEDI? Can we have a short team name, and a broader scope?)
 - What do we all want to achieve with the team?
   - Votes: 🍊 Person, 🍎 Person, 🍐 Person, 🍒 Person, 🍋 Person, 🥭 Person
   - **Ideas shared so far:**
@@ -63,3 +64,4 @@ Attendees:
   - Diversity in governance bodies
   - Diversity metrics
   - Public statement on diversity
+  - Audit of current diversity issues
