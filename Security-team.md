@@ -65,3 +65,4 @@ Here are past examples of vulnerabilities likely affecting Wagtail websites whic
 
 - [Wagtail statement on WebP vulnerability](https://wagtail.org/blog/wagtail-statement-on-webp-vulnerability/) – 2023-10-04
 - [Wagtail statement on Log4j vulnerability](https://wagtail.org/blog/log4j-statement/) – 2021-12-17
+- [Django security releases relevant to Wagtail sites](https://wagtail.org/blog/django-security-releases-relevant-to-wagtail-sites/) – 2019-12-18
