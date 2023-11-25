@@ -19,7 +19,6 @@ Teams
 
 How To
 
-- [[Adding new icons]]
 - [[Creating a new Wagtail release]]
 - [[Creating a new TWIW email shot]]
 - [[Edit ephemeral Squash sites]]
