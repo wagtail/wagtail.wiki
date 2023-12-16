@@ -16,7 +16,6 @@ In-between meetings, we collaborate via Slack, using the [#diversity](https://ap
 
 Current members:
 
-- Thibaud Colas, UTC + 0 or 1, since November 2023
 - You?, UTC - 4 or 5, since November 2023
 
 Past members: none
