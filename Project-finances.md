@@ -6,18 +6,25 @@ We manage the Wagtail project’s finances [on Open Collective](https://opencoll
 
 <!-- Keep track of major financial transactions here, from most to least recent. -->
 
+## 2024
+
+TBC
+
 ## 2023
 
-As of June 2023, our financials are publicly visible [on Open Collective](https://opencollective.com/wagtail).
+As of June 2023, our financial details are publicly visible [on Open Collective](https://opencollective.com/wagtail).
 
-- TBC: $5250 from Google Season of Docs, $5000 of which will go to our technical writer as per our [technical writer agreement](https://docs.google.com/document/d/1rGfjIg21totfH13UdOg4TdWt-KHEE3pvvSdyo7O4BZc/edit)
-- TBC: $1000 (2x $500) of mentoring stipends as part of our Google Summer of Code 2023 participation
-- TBC: $8000 from Torchbox for our participation to Outreachy December 2023
+- $5250 from Google Season of Docs, $5000 of which will go to our technical writer as per our [technical writer agreement]https://github.com/wagtail/gsod/blob/main/2023/2023-technical-writer-agreement.md)
+- $1800 ($1200 + $600) of attendance stipends for Sage Abdullah and THibaud Colas to represent Wagtail at the Google Summer of Code Mentor Summit in 2023
+- $1000 (2x $500) of mentoring stipends as part of our Google Summer of Code 2023 participation
+- $8000 from Torchbox for our participation to Outreachy in December 2023, funding one intern
+- $8000 from the Outreachy general fund for our participation to Outreachy in December 2023, funding one intern
 
 ## 2022
 
 - TBC: spent some of the GSoC budget on equipment for Outreachy December 2022
-- $8000 from Torchbox for our participation to Outreachy December 2022
+- $8000 from Torchbox for our participation to Outreachy December 2022, funding one intern
+- $16000 from the Outreachy general fund for our participation to Outreachy in December 2023, funding two interns
 - $1500 (3x $500) of mentoring stipends as part of our [Google Summer of Code 2022 participation](https://wagtail.org/blog/wagtail-cms-projects-for-google-summer-of-code-2022/), first paid to Torchbox, and then transferred to OpenCollective in October 2023.
 
 ## 2021
