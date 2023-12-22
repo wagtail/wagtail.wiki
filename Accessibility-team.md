@@ -15,16 +15,18 @@ Current members:
 - Scott Cranfill ([@Scotchester](https://github.com/Scotchester)), UTC - 4 or 5, since June 2020
 - Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), UTC + 0 or 1, since June 2020
 - Jesse Menn ([@jessemenn](https://github.com/jessemenn)), UTC - 4 or 5, since February 2021
-- Kyle Bayliss ([@kbayliss](https://github.com/kbayliss)), UTC + 0 or 1, since February 2021
 - Storm Heg ([@Stormheg](https://github.com/Stormheg)), UTC + 1 or 2, since February 2021
 - Saptak Sengupta ([@SaptakS](https://github.com/SaptakS)), since July 2021
 - Jane Hughes ([@janehughes](https://github.com/janehughes)), since June 2022
 - Albina Starykova ([@albinazs](https://github.com/albinazs)), since December 2022
 - Sage Abdullah ([@laymonage](https://github.com/laymonage)), since December 2022
-- Joshua Munn ([@jams2](https://github.com/jams2)), since December 2022
-- Victoria Ottah, since December 2022
+- Victoria Ottah ([@toriasdesign](https://github.com/toriasdesign)), since December 2023
+- Damilola Oladele ([@activus-d](https://github.com/activus-d)), since December 2023
+- Ahmed Olaitan ([@waju-ire](https://github.com/waju-ire)), since December 2023
+- Shakhrizoda Yusupova ([@shyusu4](https://github.com/shyusu4)), since December 2023
+- Ben Morse ([@Morsey187](https://github.com/Morsey187)), since December 2023
 
-Past members: Andreas Bernacca (June 2020 – January 2021), Anuja Raj (June 2022 – September 2022)
+Past members: Andreas Bernacca (June 2020 – January 2021), Anuja Raj (June 2022 – September 2022), Kyle Bayliss (February 2021 – February 2023), Joshua Munn (December 2022 – February 2023)
 
 ---
 
