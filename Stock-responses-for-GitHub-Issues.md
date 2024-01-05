@@ -1,6 +1,6 @@
 ## Support request
 
-```
+```markdown
 Hi @... - please use [Stack Overflow or the #support channel in the Wagtail Slack](https://docs.wagtail.io/en/stable/support.html) for support queries.
 ```
 
