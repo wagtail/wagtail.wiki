@@ -18,6 +18,10 @@ Current members:
 - Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), since May 2023
 - Damilola Oladele ([@activus-d](https://github.com/activus-d)), since May 2023
 - Sævar Öfjörð Magnússon ([@saevarom](https://github.com/saevarom)), since May 2023
+- Cynthia Udoh ([@Amalearner](https://github.com/Amalearner)), since December 2023
+- Victoria Poromon (TBC), since December 2023
+- Chiemezuo ([@Chiemezuo](https://github.com/Chiemezuo)), since December 2023
+- Sophia (TBC), since January 2024
 
 ---
 
