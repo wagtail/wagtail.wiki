@@ -171,7 +171,6 @@ _The SSL certificates for releases.wagtail.org and releases.wagtail.io needs to 
 ## Post-release
 
 * Close the milestone on https://github.com/wagtail/wagtail/milestones
-* Email wagtail@googlegroups.com with the release announcement
 * Announce on #announcements on Wagtail slack (and #wagtail on Torchbox slack, if you're there)
 * Create a new discussion on GitHub: https://github.com/wagtail/wagtail/discussions ([example](https://github.com/wagtail/wagtail/discussions/10399))
 * Blog and tweet about it
