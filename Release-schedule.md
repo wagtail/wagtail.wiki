@@ -12,7 +12,9 @@ Exceptionally, with 2.0 introducing breaking changes, 1.13 was designated as LTS
 
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
-| 6.0            | 1 February 2024        | 1 May 2024          | 1 August 2024       |
+| 6.2*           | 1 August 2024          | 1 November 2024     | 3 February 2025     |
+| 6.1*           | 1 May 2024             | 1 August 2024       | 1 November 2024     |
+| 6.0            | 7 February 2024        | 1 May 2024          | 1 August 2024       |
 | **5.2 LTS**    | **1 November 2023**    | **3 February 2025** | **3 February 2025** |
 | 5.1            | 1 August 2023          | 1 November 2023     | 1 February 2024     |
 | 5.0            | 2 May 2023             | 1 August 2023       | 1 November 2023     |
