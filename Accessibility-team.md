@@ -25,6 +25,7 @@ Current members:
 - Ahmed Olaitan ([@waju-ire](https://github.com/waju-ire)), since December 2023
 - Shakhrizoda Yusupova ([@shyusu4](https://github.com/shyusu4)), since December 2023
 - Ben Morse ([@Morsey187](https://github.com/Morsey187)), since December 2023
+- Yiga
 
 Past members: Andreas Bernacca (June 2020 – January 2021), Anuja Raj (June 2022 – September 2022), Kyle Bayliss (February 2021 – February 2023), Joshua Munn (December 2022 – February 2023)
 
