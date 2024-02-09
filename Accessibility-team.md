@@ -12,10 +12,10 @@ In-between meetings, we collaborate via Slack, using the [#accessibility](https:
 
 Current members:
 
-- Scott Cranfill ([@Scotchester](https://github.com/Scotchester)), UTC - 4 or 5, since June 2020
-- Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), UTC + 0 or 1, since June 2020
-- Jesse Menn ([@jessemenn](https://github.com/jessemenn)), UTC - 4 or 5, since February 2021
-- Storm Heg ([@Stormheg](https://github.com/Stormheg)), UTC + 1 or 2, since February 2021
+- Scott Cranfill ([@Scotchester](https://github.com/Scotchester)), since June 2020
+- Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), since June 2020
+- Jesse Menn ([@jessemenn](https://github.com/jessemenn)), since February 2021
+- Storm Heg ([@Stormheg](https://github.com/Stormheg)), since February 2021
 - Saptak Sengupta ([@SaptakS](https://github.com/SaptakS)), since July 2021
 - Jane Hughes ([@janehughes](https://github.com/janehughes)), since June 2022
 - Albina Starykova ([@albinazs](https://github.com/albinazs)), since December 2022
@@ -25,11 +25,10 @@ Current members:
 - Ahmed Olaitan ([@waju-ire](https://github.com/waju-ire)), since December 2023
 - Shakhrizoda Yusupova ([@shyusu4](https://github.com/shyusu4)), since December 2023
 - Ben Morse ([@Morsey187](https://github.com/Morsey187)), since December 2023
-- Yiga
+- Yigakpoa Ikpae ([@yigakpoa](https://github.com/yigakpoa)), since January 2024
 
 Past members: Andreas Bernacca (June 2020 – January 2021), Anuja Raj (June 2022 – September 2022), Kyle Bayliss (February 2021 – February 2023), Joshua Munn (December 2022 – February 2023)
 
 ## Team documentation
 
-We use [wagtail/accessibility](https://github.com/wagtail/accessibility) in GitHub to store our team’s documentation which doesn’t fit in any of Wagtail’s existing documentation systems.
-
+We use [wagtail/accessibility](https://github.com/wagtail/accessibility) in GitHub to store our team’s documentation which doesn’t fit in any of Wagtail’s existing documentation systems. For meeting notes, view [Accessibility team: meeting updates](https://github.com/wagtail/wagtail/discussions/11394).
