@@ -52,6 +52,7 @@ Core team members may be volunteers, or may have varying priorities at work whic
 - [ ] npm packages admin – remove from [wagtail organization](https://www.npmjs.com/org/wagtail) on npm, and relevant packages
 - [ ] Vercel admin – remove from [wagtail organization](https://vercel.com/wagtail) on Vercel
 - [ ] Read the Docs admin – remove from the [Wagtail project maintainers](https://readthedocs.org/dashboard/wagtail/users/) on RTD
+- [ ] Read the Docs admin – remove from the [sphinx-wagtail-theme project maintainers](https://readthedocs.org/dashboard/sphinx-wagtail-theme/users/) on RTD
 - [ ] Algolia admin – remove from our [DocSearch application](https://github.com/wagtail/wagtail/wiki/Documentation-search)
 - [ ] Google Calendar - remove from core team meeting calendar events
 - [ ] Open Collective – remove from [wagtail organization admins](https://opencollective.com/wagtail)
