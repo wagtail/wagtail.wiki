@@ -11,6 +11,7 @@ Teams
   - [[Core team participation]]
 - [[Wagtail sub teams]]
   - [[Accessibility team]]
+    - [[Accessible image model working group]]
   - [[Performance team]]
   - [[UI team]]
   - [[Security team]]
