@@ -3,7 +3,7 @@
 - [[Slack]]
 - [[Release schedule]]
 - [Roadmap](https://wagtail.org/roadmap/)
-- [[Google Summer of Code 2023]]
+- [[Google Summer of Code]]
 
 Teams
 
