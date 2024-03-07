@@ -13,3 +13,5 @@ See [GSoD 2023: Wagtail technical writer agreement](https://github.com/wagtail/g
 See our regular [Google Season of Docs 2023: project updates #10606](https://github.com/wagtail/wagtail/discussions/10606).
 
 ## Project budget
+
+See [our proposal - Project budget](https://github.com/wagtail/gsod/blob/main/2023/proposal-create-wagtail-developer-onboarding-tutorials.md#project-budget)
