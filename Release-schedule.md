@@ -18,7 +18,7 @@ Here are planned future releases and currently-supported Wagtail versions.
 
 ## Past versions
 
-All of Wagtail’s releases to date, in support and out of support.
+All of Wagtail’s major and minor releases to date, in support and out of support.
 
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
