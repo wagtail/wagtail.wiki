@@ -14,7 +14,7 @@ Here are planned future releases and currently-supported Wagtail versions.
 | 6.0            | 7 February 2024        | 1 May 2024          | 1 August 2024       |
 | **5.2 LTS**    | **1 November 2023**    | **3 February 2025** | **3 February 2025** |
 
-\* Future version numbers are provisional - these may receive a major version number increment, depending on the extent of backwards-incompatible changes and significant UI differences.
+_\* Future version numbers are provisional_ - these may receive a major version number increment, depending on the extent of backwards-incompatible changes and significant UI differences.
 
 ## Past versions
 
