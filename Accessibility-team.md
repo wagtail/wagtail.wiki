@@ -10,6 +10,8 @@ In-between meetings, we collaborate via Slack, using the [#accessibility](https:
 
 ## Team members
 
+<!-- Keep this in sync with https://github.com/wagtail/accessibility/blob/main/README.md -->
+
 <table>
   <tbody>
     <tr>
