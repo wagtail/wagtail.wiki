@@ -35,6 +35,9 @@ The Wagtail core team are:
     UK,
     [UTC+0/1](https://www.timeanddate.com/worldclock/uk/oxford)
   - Areas of interest: backend, documentation, workflow
+- Jake Howard ([RealOrangeOne](https://github.com/RealOrangeOne))
+  - [Torchbox](https://www.torchbox.com), UK, [UTC+0/1](https://www.timeanddate.com/worldclock/uk)
+  - Areas of interest: backend, security, performance, deployment
 - Kalob Taulien ([KalobTaulien](https://github.com/kalobtaulien))
   - Canada, [UTC-6/7](https://www.timeanddate.com/worldclock/canada/edmonton)
   - Areas of interest: backend, community, documentation
