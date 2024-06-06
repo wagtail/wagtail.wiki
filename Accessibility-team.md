@@ -19,7 +19,7 @@ In-between meetings, we collaborate via Slack, using the [#accessibility](https:
       <td align="center" valign="top" width="14.28%"><a href="https://thib.me/"><img src="https://avatars.githubusercontent.com/u/877585?v=4?s=100" width="100px;" alt="Thibaud Colas"/><br /><sub><b>Thibaud Colas</b></sub></a><br />Since June 2020</td>
       <td align="center" valign="top" width="14.28%"><a href="https://jessemenn.com/"><img src="https://avatars.githubusercontent.com/u/1834167?v=4?s=100" width="100px;" alt="Jesse Menn"/><br /><sub><b>Jesse Menn</b></sub></a><br />Since Feb 2021</td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/Stormheg"><img src="https://avatars.githubusercontent.com/u/13856515?v=4?s=100" width="100px;" alt="Storm Heg"/><br /><sub><b>Storm Heg</b></sub></a><br />Since Feb 2021</td>
-      <td align="center" valign="top" width="14.28%"><a href="https://saptaks.website/"><img src="https://avatars.githubusercontent.com/u/9530293?v=4?s=100" width="100px;" alt="Saptak Sengupta"/><br /><sub><b>Saptak Sengupta</b></sub></a><br />Since July 2021</td>
+      <td align="center" valign="top" width="14.28%"><a href="https://saptaks.website/"><img src="https://avatars.githubusercontent.com/u/9530293?v=4?s=100" width="100px;" alt="Saptak S"/><br /><sub><b>Saptak S</b></sub></a><br />Since July 2021</td>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/janehughes"><img src="https://avatars.githubusercontent.com/u/8680557?v=4?s=100" width="100px;" alt="janehughes"/><br /><sub><b>janehughes</b></sub></a><br />Since June 2022</td>
     </tr>
     <tr>
