@@ -154,6 +154,7 @@ new Crawler({
 
 ### Crawler configuration CHANGELOG
 
+- 2024-07-18: Update `rateLimit` to `1` as Read the Docs now raises `429 Too Many Requests` errors otherwise (Thibaud Colas)
 - 2023-03-28: Add `caption, td, th` as elements to index as content, to index HTML tables embedded into the docs (Thibaud Colas)
 - 2023-03-20: Add `separatorsToIndex`, `recordVersion: v2`, and indexing of definition lists as hierarchy (Thibaud Colas)
 - 2023-03-13: Add `exclusionPatterns` for past Wagtail releases using different search infrastructure, so the crawls are faster (Thibaud Colas)
