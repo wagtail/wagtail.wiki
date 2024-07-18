@@ -14,13 +14,13 @@ We track a copy of the configuration and history of changes here, in addition to
 
 <details>
 
-<summary>Current crawler configuration (last updated 2023-03-28)</summary>
+<summary>Current crawler configuration (last updated 2024-07-18)</summary>
 
 ```js
 new Crawler({
   appId: "XSYGEO7KMJ",
   apiKey: "c8556131d460c9e7cd8a218407329e94",
-  rateLimit: 8,
+  rateLimit: 1,
   maxDepth: 10,
   startUrls: ["https://docs.wagtail.org/"],
   renderJavaScript: false,
