@@ -56,3 +56,4 @@ Core team members may be volunteers, or may have varying priorities at work whic
 - [ ] Algolia admin – remove from our [DocSearch application](https://github.com/wagtail/wagtail/wiki/Documentation-search)
 - [ ] Google Calendar - remove from core team meeting calendar events
 - [ ] Open Collective – remove from [wagtail organization admins](https://opencollective.com/wagtail)
+- [ ] YouTube – remove access to the channel
