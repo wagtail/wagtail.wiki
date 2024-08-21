@@ -1,5 +1,3 @@
-THIS DOCUMENT IS A DRAFT
-
 Since there are many ways to host a Wagtail site, and many commercial products available, it is in our interest to help guide Wagtail users with some recommended hosting setups. If you are a hosting provider, we encourage you to support Wagtail, and offer the following framework for listing your hosting platform on the official Wagtail Docs to help gain exposure and drive new potential customers your way.
 
 All providers must meet the minimum requirements below to be listed on the Wagtail docs. Providers will then be listed alphabetically within their class, with Wagtail-Level Support first, Python-Level Support second, and Infrastructure-Level Support third.
@@ -10,8 +8,7 @@ To be considered a Wagtail hosting provider, your platform must meet the minimum
 
 * Ability for new customers to sign up (i.e. open to the public).
 * Publicly available pricing guides (i.e. your prices must be clearly posted, not gated behind "contact us" links).
-* Officially supports at least one non-EOL version of Python (i.e. as of 2024, this means Python 3.8 to 3.12), and a WSGI server.
-* Provide a written step-by-step guide for a customer to host a Wagtail site on your platform. This guide will be linked in the Wagtail docs. If the guide 404s in the future, your listing will be removed.
+* Provide a written step-by-step guide for a customer to host a Wagtail site on your platform. This guide will be linked in the Wagtail docs.
 
 ## 1. Wagtail-Level Support
 
@@ -39,6 +36,5 @@ If your hosting product meets the criteria for one of the levels above, you can 
 
 * Name
 * Link to website (which includes pricing info).
-* Description (100 words or less).
-* Market focus (e.g. United States, Europe, specific countries, global).
 * Link to your Wagtail setup guide.
+* Description (100 words or less).
