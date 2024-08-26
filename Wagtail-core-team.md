@@ -59,9 +59,8 @@ The Wagtail core team are:
     [UTC-4/5](https://www.timeanddate.com/time/zone/usa/new-york)
 - Naomi Morduch Toubman
   ([nmorduch](https://github.com/nmorduch))
-  - [New America](https://www.newamerica.org/),
-    USA,
-    [UTC-4/5](https://www.timeanddate.com/time/zone/usa/new-york)
+  - Portugal,
+    [UTC+0/1](https://www.timeanddate.com/worldclock/portugal)
   - Areas of interest: frontend, design, accessibility
 - Sævar Öfjörð Magnússon ([saevarom](https://github.com/saevarom))
   - [Overcast](https://www.overcast.is/), Iceland, [UTC+0](https://www.timeanddate.com/worldclock/iceland/reykjavik)
