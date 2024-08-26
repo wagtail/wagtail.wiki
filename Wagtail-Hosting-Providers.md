@@ -12,14 +12,14 @@ To be considered a Wagtail hosting provider, your platform must meet the minimum
 
 ## 1. Wagtail-Level Support
 
-This encompasses the "Application-as-a-Service" layer. This means the provider directly offers a ready-made Wagtail installation, without the need for the customer to configure a Python installation, WSGI server, hardware, Operating System, databases, or media storage. The provider must offer the following features:
+This encompasses the "Application-as-a-Service" layer. This means the provider directly offers a ready-made Wagtail installation, without the need for the customer to configure a Python installation, WSGI server, databases, media storage, or operating system. The provider must offer the following features:
 * A button, command, or feature which automatically deploys a fully-working customer-owned Wagtail website, publicly hosted on the Internet with a URL. This would most likely be some kind of boilerplate website (i.e. hello world, Wagtail Bakery, etc.). This feature must not require the user to provide their own Wagtail codebase, however they may optionally provide their own codebase.
 * A supported Django database which is automatically configured without further user input (SQLite, MySQL, MariaDB, PostgreSQL, Oracle).
 * A supported media storage which is automatically configured without further user input (i.e. Filesystem, object/blob storage buckets).
 
 ## 2. Python-Level Support
 
-This encompasses the "Platform-as-a-Service" layer. This means you don't offer Wagtail directly, but rather offer a generic Python + WSGI installation, without the need for the user to configure the hardware or Operating System level.
+This encompasses the "Platform-as-a-Service" layer. This means you don't offer Wagtail directly, but rather offer a generic Python + WSGI installation, without the need for the user to configure the operating system.
 
 * A button, command, or feature which automatically deploys a fully-working Python environment.
 * The ability for the customer to add a Web and/or WSGI server.
@@ -28,7 +28,7 @@ This encompasses the "Platform-as-a-Service" layer. This means you don't offer W
 
 ## 3. Infrastructure-Level Support
 
-This encompasses the "Infrastructure-as-a-Service" layer. This means you offer virtual machines and other resources necessary for the user to "roll their own" Wagtail installation. It is essential to provide the user with a complete guide as to how to install an Operating System, Web Server, Python, WSGI, Database Server, etc. necessary to run a Wagtail codebase.
+This encompasses the "Infrastructure-as-a-Service" layer. This means you offer virtual machines and other resources necessary for the user to "roll their own" Wagtail installation. It is essential to provide the user with a complete guide as to how to install an operating system, web server, Python, WSGI, database server, etc. necessary to run a Wagtail codebase.
 
 ## How to List Yourself in the Wagtail Docs
 
