@@ -83,18 +83,19 @@ npm install
 python ./setup.py sdist bdist_wheel
 ```
 
-This will create a `.tar.gz` package and a `.whl` package in the 'dist' directory. We now need to test that these installs successfully - from a location other than wagtail root (because the presence of the `wagtail` directory confuses the installer), run:
+This will create a `.tar.gz` package and a `.whl` package in the 'dist' directory. We now need to test that these install successfully - from a location other than wagtail root (because the presence of the `wagtail` directory confuses the installer), run:
 
 ```bash
 mkvirtualenv wagtailinstalltest
-pip install /path/to/wagtail-0.x.x.tar.gz
+pip install /path/to/wagtail-x.x.x.whl
 wagtail start myproject
 cd myproject
 ./manage.py migrate
+./manage.py createsuperuser
 ./manage.py runserver
 ```
 
-and confirm that the site starts up successfully at http://localhost:8000/ . Repeat the test with the `.whl` package. (Note that bringing up a Vagrant VM will not work at this point, because the provisioning script will try to install a version of Wagtail that isn't on PyPI yet.)
+and confirm that the site starts up successfully at http://localhost:8000/ . (Note that bringing up a Vagrant VM will not work at this point, because the provisioning script will try to install a version of Wagtail that isn't on PyPI yet.)
 
 ## GitHub release
 
