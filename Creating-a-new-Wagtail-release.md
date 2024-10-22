@@ -209,6 +209,10 @@ Search the code base for `django.VERSION` and `DJANGO_VERSION`. Remove any code 
 
 `versionadded` and `versionchanged` notes for old versions of Wagtail should be removed from the docs. These notes are kept for two releases. If Wagtail 6.2 had just been released, `versionadded` and `versionchanged` notes from version `6.1` should be dropped. This will leave notes in the docs only for the `stable/6.1.x` and `stable/6.2.x` branches, with notes added for 6.3 being added for the next release (the `main` branch).
 
+Take care not to remove information that is still meaningful to users but not communicated elsewhere in the text: for example, if a note says "Changed in version 6.3: constraints can now be specified using `UniqueConstraint` instead of `unique_together`", the author of the note should have documented the use of `UniqueConstraint` in the main body of the text - if they didn't, that needs to be done now.
+
+An exception to this is notes that indicate that a setting or feature has been deprecated but has not yet been removed outright (because that will happen in the next major release) - in this case it's better to leave the `versionchanged` note in place (potentially for more than two releases), so that it can easily be found when the time comes to remove it in the major release.
+
 #### Bump the version
 
 * Update `wagtail/__init__.py` with the new version number, e.g. `VERSION = (5, 2, 0, 'alpha', 1)`
