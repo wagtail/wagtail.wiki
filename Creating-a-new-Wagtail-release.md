@@ -231,7 +231,7 @@ Update `CHANGELOG.txt` with a new section:
  * ...
 ```
 
-Create a new file in `docs/releases/` with the following template:
+Create a new file in `docs/releases/` with the following template, and add a link to it from `docs/releases/index.rst`:
 
 <details>
 
