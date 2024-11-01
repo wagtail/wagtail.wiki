@@ -18,7 +18,7 @@ Current members:
 - Matthew Westcott (@gasman), UK
 - Jake Howard (@RealOrangeOne), UK
 - Tom Usher (@tomusher), UK
-- Jacob Topp-Mugglestone (@jacobtoppm), UK
+- Emily Topp-Mugglestone (@emilytoppm), UK
 - Dan Braghis (@zerolab), UK
 
 ## 2021-07-29
