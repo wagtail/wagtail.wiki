@@ -29,8 +29,8 @@ The Wagtail core team are:
     USA,
     [UTC-4/5](https://www.timeanddate.com/time/zone/usa/new-york)
   - Areas of interest: community, UI, UX, headless
-- Jacob Topp-Mugglestone
-  ([jacobtoppm](https://github.com/jacobtoppm))
+- Emily Topp-Mugglestone
+  ([emilytoppm](https://github.com/emilytoppm))
   - [Torchbox](https://www.torchbox.com),
     UK,
     [UTC+0/1](https://www.timeanddate.com/worldclock/uk/oxford)
