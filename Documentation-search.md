@@ -1,3 +1,7 @@
+🚧 we have moved over to the Read the Docs Addons search, all of the information on this page is being reworked accordingly.
+
+---
+
 We use [Algolia DocSearch](https://docsearch.algolia.com/) for the documentation search on [docs.wagtail.org](https://docs.wagtail.org/). DocSearch is made of three components: the search UI widget, the crawler, and the search index. All three can be configured extensively.
 
 ## Search widget
