@@ -38,6 +38,7 @@ Core team members may be volunteers, or may have varying priorities at work whic
 - [ ] GitHub org admin – check team memberships for any other team as appropriate
 - [ ] GitHub org admin – review potential projects to archive under [github.com/wagtail](https://github.com/wagtail)
 - [ ] GitHub org admin – remove from the GitHub organization if they aren’t involved with any active project
+- [ ] GitHub org admin – remove from [Wagtail Nest](https://github.com/orgs/wagtail-nest/people)
 - [ ] GitHub core team – remove from the [core team wiki page](https://github.com/wagtail/wagtail/wiki/Wagtail-core-team)
 - [ ] GitHub core team – move from the "core team" list to the "alumni" list in [CONTRIBUTORS.rst](https://github.com/wagtail/wagtail/blob/main/CONTRIBUTORS.rst)
 - [ ] Slack admin – remove from the Posting permissions on the `#announcements` Slack channel
@@ -45,7 +46,7 @@ Core team members may be volunteers, or may have varying priorities at work whic
 - [ ] Wagtail admin – set account to inactive on wagtail.org
 - [ ] Wagtail admin – remove admin rights from madewithwagtail.org
 - [ ] Wagtail admin – remove admin rights from guide.wagtail.org
-- [ ] Wagtail admin – remove name from https://wagtail.org/core-team
+- [ ] Wagtail admin – remove name from [wagtail.org core team page](https://wagtail.org/core-team/)
 - [ ] npm admin – remove from [wagtail](https://www.npmjs.com/org/wagtail) organisation on npm
 - [ ] PyPI packages admin – remove from PyPI organization
 - [ ] PyPI packages admin – remove from all relevant Wagtail PyPI packages
