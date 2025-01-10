@@ -6,19 +6,23 @@ We manage the Wagtail project’s finances [on Open Collective](https://opencoll
 
 <!-- Keep track of major financial transactions here, from most to least recent. -->
 
+## 2025
+
 ## 2024
 
-- $1000 (2x $500) of organization stipends as part of our Google Summer of Code 2023 participation
+- $1200 of attendance stipend for Storm Heg to represent Wagtail at the Google Summer of Code Mentor Summit in 2024
+- Expense: $1100 for Storm expenses for the Mentor Summit
+- $1000 (2x $500) of organization stipends as part of our Google Summer of Code 2024 participation
 - $500 from DEFNA for Wagtail Space US
-- Expense: $498.97 + tax for 100 recycled enamel pins for use as speaker gifts for Wagtail Space US and as rewards for our long-standing volunteers and any outstanding contributors the core team wishes to recognize.
-
+- Expense: $437.26 for 100 recycled enamel pins for use as speaker gifts for Wagtail Space US and as rewards for our long-standing volunteers and any outstanding contributors the core team wishes to recognize.
 
 ## 2023
 
 As of June 2023, our financial details are publicly visible [on Open Collective](https://opencollective.com/wagtail).
 
 - $5250 from Google Season of Docs, $5000 of which will go to our technical writer as per our [technical writer agreement]https://github.com/wagtail/gsod/blob/main/2023/2023-technical-writer-agreement.md)
-- $1800 ($1200 + $600) of attendance stipends for Sage Abdullah and THibaud Colas to represent Wagtail at the Google Summer of Code Mentor Summit in 2023
+- Expense: $5000 ($3000 + $2000) to Damilola Oladele, our Season of Docs technical writer
+- $1800 ($1200 + $600) of attendance stipends for Sage Abdullah and Thibaud Colas to represent Wagtail at the Google Summer of Code Mentor Summit in 2023
 - $1000 (2x $500) of organization stipends as part of our Google Summer of Code 2023 participation
 - $8000 from Torchbox for our participation to Outreachy in December 2023, funding one intern
 - $8000 from the Outreachy general fund for our participation to Outreachy in December 2023, funding one intern
