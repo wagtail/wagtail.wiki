@@ -33,6 +33,8 @@
     * Update any mentions and links of the previous version e.g. 5.0 to the current version e.g. 5.1.
     * Update the rest of the content based on the rendered release notes in the developer docs, but only include parts that are relevant for content editors.
     * Publish the page.
+    * Go to https://guide.wagtail.org/admin/redirects/133/
+    * Update the redirect target to the new page for the new release
   * Commit the changes to the `stable/5.1.x` branch, e.g. `git commit -m "Update What's new in Wagtail version menu item to 5.1"`.
 * Update `wagtail/__init__.py` with the new version number.
   * For a release candidate: `VERSION = (5, 1, 0, 'rc', 1)`
@@ -47,10 +49,6 @@
   * **Fill in the release date, and remove any `IN DEVELOPMENT` text, in:**
     * `CHANGELOG.txt`
     * the release notes page in `docs/releases/`
-* **For a minor release:**
-  * **Update the redirect on the guide.wagtail.org.**
-    * Go to https://guide.wagtail.org/admin/redirects/133/
-    * Update the redirect target to the correct page for the new release
 * Confirm that the latest revision is passing on [GitHub Actions CI](https://github.com/wagtail/wagtail/actions)
 
 You can do the above steps with your existing clone of the Wagtail repository.
