@@ -3,6 +3,10 @@
 * A 'stable' branch should exist in git, e.g. `stable/5.1.x`. Switch to that branch.
   * If making the first release candidate for a new Wagtail version, we will create this later. Use the `main` branch for now.
 * There should be a release notes page about the release in `docs/releases/`, e.g. `5.1.md`.
+  * Consider moving items from "Other features" to separate "What’s new" sections to better highlight them. In particular for work that:
+    * Will be highly beneficial to Wagtail users (CMS editors or developers)
+    * Is present on the [Wagtail public roadmap](https://wagtail.org/roadmap/)
+    * Involves a large number of contributors
   * Ensure that any deprecated features are mentioned in the "Upgrade considerations" section.
   * If there are a large number of upgrade considerations, consider organising them by largest impact first, and breaking them down into:
     * Changes affecting all projects
