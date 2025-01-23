@@ -4,16 +4,16 @@ New feature releases of Wagtail are released every three months. These releases 
 
 Here are planned future releases and currently-supported Wagtail versions. View the [Wagtail roadmap](https://wagtail.org/roadmap/) to learn about upcoming improvements.
 
+<!-- | **6.7 LTS\***  | 3 November 2025        | 4 May 2027          | 4 May 2027          | -->
 <!-- | 6.6\*          | 4 August 2025          | 3 November 2025     | 2 February 2026     | -->
-<!--  | 6.5\*          | 1 May 2025             | 4 August 2025       | 3 November 2025     | -->
 
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
-| 6.4\*          | 3 February 2025        | 1 May 2025          | 1 August 2025       |
-| **6.3 LTS**    | **1 November 2024**    | **3 February 2026** | **3 February 2026** |
+| 6.5\*          | 1 May 2025             | 4 August 2025       | 3 November 2025     |
+| 6.4            | 3 February 2025        | 1 May 2025          | 1 August 2025       |
+| **6.3 LTS**    | **1 November 2024**    | **1 May 2026**      | **1 May 2026**      |
 | 6.2            | 1 August 2024          | 1 November 2024     | 1 February 2025     |
-| 6.1            | 1 May 2024             | 1 August 2024       | 1 November 2024     |
-| **5.2 LTS**    | **1 November 2023**    | **3 February 2025** | **3 February 2025** |
+| **5.2 LTS**    | **1 November 2023**    | **1 May 2025**      | **1 May 2025**      |
 
 \*: Future version numbers are provisional. These may receive a major version number increment, depending on the extent of backwards-incompatible changes and significant UI differences.
 
@@ -23,11 +23,11 @@ All of Wagtail’s major and minor releases to date, in support and out of suppo
 
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
-| **6.3 LTS**    | **1 November 2024**    | **3 February 2026** | **3 February 2026** |
+| **6.3 LTS**    | **1 November 2024**    | **1 May 2026**      | **1 May 2026**      |
 | 6.2            | 1 August 2024          | 1 November 2024     | 1 February 2025     |
 | 6.1            | 1 May 2024             | 1 August 2024       | 1 November 2024     |
 | 6.0            | 7 February 2024        | 1 May 2024          | 1 August 2024       |
-| **5.2 LTS**    | **1 November 2023**    | **3 February 2025** | **3 February 2025** |
+| **5.2 LTS**    | **1 November 2023**    | **1 May 2025**      | **1 May 2025**      |
 | 5.1            | 1 August 2023          | 1 November 2023     | 1 February 2024     |
 | 5.0            | 2 May 2023             | 1 August 2023       | 1 November 2023     |
 | 4.2            | 1 February 2023        | 2 May 2023          | 1 August 2023       |
@@ -64,6 +64,6 @@ Additionally, patch releases will be issued as needed, to fix bugs and security 
 
 ### Long-Term Support (LTS) releases
 
-A feature release will usually stop receiving patch release updates when the next feature release comes out. However, selected feature releases are designated as Long Term Support (LTS) releases, and will continue to receive maintenance updates to address any security and data-loss related issues that arise. Typically, a Long Term Support release will happen once every four feature releases and receive updates for five feature releases, giving a support period of fifteen months with a three month overlap.
+A feature release will usually stop receiving patch release updates when the next feature release comes out. However, selected feature releases are designated as Long Term Support (LTS) releases, and will continue to receive maintenance updates to address any security and data-loss related issues that arise. Typically, a Long Term Support release will happen once every four feature releases and receive updates for six feature releases, giving a support period of eighteen months with a six month overlap.
 
 Also, Long Term Support releases will ensure compatibility with at least one [Django Long Term Support release](https://www.djangoproject.com/download/#supported-versions).
