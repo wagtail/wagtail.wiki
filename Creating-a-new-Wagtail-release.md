@@ -39,7 +39,6 @@
     * Publish the page.
     * Go to https://guide.wagtail.org/admin/redirects/133/
     * Update the redirect target to the new page for the new release
-  * Commit the changes to the `stable/5.1.x` branch, e.g. `git commit -m "Update What's new in Wagtail version menu item to 5.1"`.
 * Update `wagtail/__init__.py` with the new version number.
   * For a release candidate: `VERSION = (5, 1, 0, 'rc', 1)`
   * For a major release: `VERSION = (6, 0, 0, 'final', 1)`
