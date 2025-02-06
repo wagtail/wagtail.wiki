@@ -66,4 +66,4 @@ Additionally, patch releases will be issued as needed, to fix bugs and security 
 
 A feature release will usually stop receiving patch release updates when the next feature release comes out. However, selected feature releases are designated as Long Term Support (LTS) releases, and will continue to receive maintenance updates to address any security and data-loss related issues that arise. Typically, a Long Term Support release will happen once every four feature releases and receive updates for six feature releases, giving a support period of eighteen months with a six month overlap.
 
-Also, Long Term Support releases will ensure compatibility with at least one [Django Long Term Support release](https://www.djangoproject.com/download/#supported-versions).
+Also, Long Term Support releases will ensure compatibility with at least one [Django Long Term Support release](https://www.djangoproject.com/download/#supported-versions). View our [Wagtail and Django release timeline](https://github.com/orgs/wagtail/projects/64/views/1) to compare supported versions over time.
