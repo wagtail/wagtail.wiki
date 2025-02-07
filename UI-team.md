@@ -9,7 +9,9 @@ We meet every two weeks on Zoom, rotating between three time slots to offer meet
 
 ## Team members
 
-Current members: none. We’re [resuming activities in February 2025](https://wagtail.org/blog/resuming-wagtail-ui-team/)
+Current members: We’re [resuming activities in February 2025](https://wagtail.org/blog/resuming-wagtail-ui-team/).
+
+- Sage Abdullah ([@laymonage](https://github.com/laymonage)), UTC + 0 or 1, since February 2025
 
 Past members:
 
