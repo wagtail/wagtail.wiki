@@ -1,4 +1,4 @@
-**Draft team charter proposal** 👋 Join [#sustainability](https://wagtailcms.slack.com/archives/C057TG7UTRA) in the [Wagtail Slack](https://github.com/wagtail/wagtail/wiki/slack).
+Join [#sustainability](https://wagtailcms.slack.com/archives/C057TG7UTRA) in the [Wagtail Slack](https://github.com/wagtail/wagtail/wiki/slack).
 
 ## Team charter
 
