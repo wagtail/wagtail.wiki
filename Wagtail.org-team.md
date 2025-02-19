@@ -9,5 +9,5 @@ In-between meetings, we collaborate via Slack, using the [#wagtail-org](https://
 ## Team members
 
 - Meagen Voss [@vossisboss](https://github.com/vossisboss)
-- Chiemezuo Akujobi [@chiemezuo](https://github.com/chiemezuo)
+- Chiemezuo Akujobi [@Chiemezuo](https://github.com/Chiemezuo)
 - Storm Heg [@Stormheg](https://github.com/Stormheg)
