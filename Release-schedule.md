@@ -9,10 +9,10 @@ Here are planned future releases and currently-supported Wagtail versions. View 
 
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
-| 6.5\*          | 1 May 2025             | 4 August 2025       | 3 November 2025     |
-| 6.4            | 3 February 2025        | 1 May 2025          | 1 August 2025       |
+| 6.5\*          | 6 May 2025             | 4 August 2025       | 3 November 2025     |
+| 6.4            | 3 February 2025        | 6 May 2025          | 4 August 2025       |
 | **6.3 LTS**    | **1 November 2024**    | **1 May 2026**      | **1 May 2026**      |
-| **5.2 LTS**    | **1 November 2023**    | **1 May 2025**      | **1 May 2025**      |
+| **5.2 LTS**    | **1 November 2023**    | **6 May 2025**      | **6 May 2025**      |
 
 \*: Future version numbers are provisional. These may receive a major version number increment, depending on the extent of backwards-incompatible changes and significant UI differences.
 
@@ -22,12 +22,12 @@ All of Wagtail’s major and minor releases to date, in support and out of suppo
 
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
-| 6.4            | 3 February 2025        | 1 May 2025          | 1 August 2025       |
+| 6.4            | 3 February 2025        | 6 May 2025          | 4 August 2025       |
 | **6.3 LTS**    | **1 November 2024**    | **1 May 2026**      | **1 May 2026**      |
 | 6.2            | 1 August 2024          | 1 November 2024     | 1 February 2025     |
 | 6.1            | 1 May 2024             | 1 August 2024       | 1 November 2024     |
 | 6.0            | 7 February 2024        | 1 May 2024          | 1 August 2024       |
-| **5.2 LTS**    | **1 November 2023**    | **1 May 2025**      | **1 May 2025**      |
+| **5.2 LTS**    | **1 November 2023**    | **6 May 2025**      | **6 May 2025**      |
 | 5.1            | 1 August 2023          | 1 November 2023     | 1 February 2024     |
 | 5.0            | 2 May 2023             | 1 August 2023       | 1 November 2023     |
 | 4.2            | 1 February 2023        | 2 May 2023          | 1 August 2023       |
