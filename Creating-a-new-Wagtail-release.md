@@ -11,7 +11,7 @@
   * If there are a large number of upgrade considerations, consider organising them by largest impact first, and breaking them down into:
     * Changes affecting all projects
     * Deprecation of old functionality
-    * Changes affecting Wagtail customisations
+    * Changes affecting Wagtail customizations
     * Changes to undocumented internals
 * `CHANGELOG.txt` should contain a section for the new release.
 * The minor version of the release should be listed in the 'compatible Django / Python versions' table in `docs/releases/upgrading.md`.
@@ -58,7 +58,7 @@ You can do the above steps with your existing clone of the Wagtail repository.
 
 ## Prerequisites
 
-You will need the `wheel` and `twine` packages (`pip install wheel`, `pip install twine` from a fresh empty virtualenv will work fine) and a working Node/NPM build on your host machine.
+You will need the `build` and `twine` packages (`pip install build`, `pip install twine` from a fresh empty virtualenv will work fine) and a working Node/NPM build on your host machine.
 
 You will also need to be [authenticated with PyPI](https://pypi.org/help/#apitoken) with a user account that's listed as a maintainer of the `wagtail` project - the sysadmin team at Torchbox have access to the shared `torchbox` account and can add you if necessary.
 
@@ -81,7 +81,7 @@ From the root of the wagtail codebase, run:
 ```bash
 nvm use
 npm install
-python ./setup.py sdist bdist_wheel
+python -m build
 ```
 
 This will create a `.tar.gz` package and a `.whl` package in the 'dist' directory. We now need to test that these install successfully - from a location other than wagtail root (because the presence of the `wagtail` directory confuses the installer), run:
@@ -273,7 +273,7 @@ depth: 1
 
 ## Upgrade considerations - deprecation of old functionality
 
-## Upgrade considerations - changes affecting Wagtail customisations
+## Upgrade considerations - changes affecting Wagtail customizations
 
 ## Upgrade considerations - changes to undocumented internals
 ````
