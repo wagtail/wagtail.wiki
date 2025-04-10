@@ -4,12 +4,12 @@ New feature releases of Wagtail are released every three months. These releases 
 
 Here are planned future releases and currently-supported Wagtail versions. View the [Wagtail roadmap](https://wagtail.org/roadmap/) to learn about upcoming improvements.
 
-<!-- | **6.7 LTS\***  | 3 November 2025        | 4 May 2027          | 4 May 2027          | -->
-<!-- | 6.6\*          | 4 August 2025          | 3 November 2025     | 2 February 2026     | -->
+<!-- | 7.2\*          | 3 November 2025        | 4 May 2027          | 4 May 2027          | -->
+<!-- | 7.1\*          | 4 August 2025          | 3 November 2025     | 2 February 2026     | -->
 
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
-| 6.5\*          | 6 May 2025             | 4 August 2025       | 3 November 2025     |
+| **7.0 LTS\***  | 6 May 2025             | 4 August 2025       | 3 November 2025     |
 | 6.4            | 3 February 2025        | 6 May 2025          | 4 August 2025       |
 | **6.3 LTS**    | **1 November 2024**    | **1 May 2026**      | **1 May 2026**      |
 | **5.2 LTS**    | **1 November 2023**    | **6 May 2025**      | **6 May 2025**      |
