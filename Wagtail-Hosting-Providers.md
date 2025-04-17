@@ -1,3 +1,7 @@
+If you're looking for a Wagtail hosting provider, check the [Wagtail hosting and deployment guide here](https://docs.wagtail.org/en/latest/deployment/).
+
+If you're a hosting provider looking to support Wagtail, read on!
+
 Since there are many ways to host a Wagtail site, and many commercial products available, it is in our interest to help guide Wagtail users with some recommended hosting setups. If you are a hosting provider, we encourage you to support Wagtail, and offer the following framework for listing your hosting platform on the official Wagtail Docs to help gain exposure and drive new potential customers your way.
 
 All providers must meet the minimum requirements below to be listed on the Wagtail docs. Providers will then be listed alphabetically within their class, with Wagtail-Level Support first, Python-Level Support second, and Infrastructure-Level Support third.
