@@ -16,7 +16,7 @@ Adding new guidelines
 
 # Documentation
 
-## Readme
+## README
 
 - Must be written in Markdown and named `README.md`
 - Must be visible on PyPI and renders properly
@@ -27,7 +27,7 @@ Adding new guidelines
 - Must include an installation guide. This could be an abridged version of what is in the docs, but it must link to the full guide in the docs if this is the case
 - Must link to full documentation (or, for small packages, documentation included directly in the readme)
 - Must link to the Github discussions board that should be enabled on the repo (see Support)
-- Must mention where to report security issues (security@wagtail.io)
+- Must mention where to report security issues (security@wagtail.org)
 
 ## Documentation
 
