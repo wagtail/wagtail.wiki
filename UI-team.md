@@ -15,12 +15,12 @@ Current members: We’re [resuming activities in February 2025](https://wagtail.
 - Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), UTC + 0 or 1, since December 2021
 - Chiemezuo Akujobi ([@chiemezuo](https://github.com/Chiemezuo), since February 2025
 - Kasey Kelly ([@kkellydesign](https://github.com/kkellydesign), since February 2025
-- Matthew
-- Fabien
-- Srishti
-- Hope
-- Marcos
-- Samatha
+- Matthew, since February 2025
+- Fabien, since February 2025
+- Srishti, since February 2025
+- Hope, since February 2025
+- Marcos, since February 2025
+- Samatha, since February 2025
 
 Past members:
 
