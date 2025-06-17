@@ -15,7 +15,12 @@ Current members: We’re [resuming activities in February 2025](https://wagtail.
 - Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), UTC + 0 or 1, since December 2021
 - Chiemezuo Akujobi ([@chiemezuo](https://github.com/Chiemezuo), since February 2025
 - Kasey Kelly ([@kkellydesign](https://github.com/kkellydesign), since February 2025
-- TBC 2025 members
+- Matthew
+- Fabien
+- Srishti
+- Hope
+- Marcos
+- Samatha
 
 Past members:
 
