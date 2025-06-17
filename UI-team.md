@@ -13,14 +13,16 @@ Current members: We’re [resuming activities in February 2025](https://wagtail.
 
 - Sage Abdullah ([@laymonage](https://github.com/laymonage)), UTC + 0 or 1, since February 2025
 - Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), UTC + 0 or 1, since December 2021
-- Chiemezuo Akujobi ([@chiemezuo](https://github.com/Chiemezuo), since February 2025
-- Kasey Kelly ([@kkellydesign](https://github.com/kkellydesign), since February 2025
-- Matthew Westcott ([@gasman](https://github.com/gasman)), since February 2025
-- Fabien Le Frapper ([@fabienheureux](https://github.com/fabienheureux)), since February 2025
-- Srishti Jaiswal ([@Srishti-j18](https://github.com/Srishti-j18)), since February 2025
-- Hope Adoli ([@hopeadoli](https://github.com/hopeadoli)), since February 2025
-- Marcos Irureta Goyena ([@irugoy](https://github.com/irugoy)), since February 2025
-- Samatha Gajula ([@gajulasamatha](https://github.com/gajulasamatha)), since February 2025
+- Chiemezuo Akujobi ([@chiemezuo](https://github.com/Chiemezuo), UTC + 0, since February 2025
+- Kasey Kelly ([@kkellydesign](https://github.com/kkellydesign), UTC - 4, since February 2025
+- Matthew Westcott ([@gasman](https://github.com/gasman)), UTC + 0 or 1, since February 2025
+- Fabien Le Frapper ([@fabienheureux](https://github.com/fabienheureux)), UTC + 1 or 2, since February 2025
+- Srishti Jaiswal ([@Srishti-j18](https://github.com/Srishti-j18)), UTC + 5:30, since February 2025
+- Hope Adoli ([@hopeadoli](https://github.com/hopeadoli)), UTC + 0, since February 2025
+- Marcos Irureta Goyena ([@irugoy](https://github.com/irugoy)), UTC - 3, since February 2025
+- Samatha Gajula ([@gajulasamatha](https://github.com/gajulasamatha)), UTC + 5:30, since February 2025
+- Ben Enright ([@benenright](https://github.com/benenright)), UTC + 0 or 1, since February 2025
+- LB (Ben Johnston) ([@lb-](https://github.com/lb-)), UTC + 10, since February 2025
 
 Past members:
 
