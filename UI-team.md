@@ -12,6 +12,9 @@ We meet every two weeks on Zoom, rotating between three time slots to offer meet
 Current members: We’re [resuming activities in February 2025](https://wagtail.org/blog/resuming-wagtail-ui-team/).
 
 - Sage Abdullah ([@laymonage](https://github.com/laymonage)), UTC + 0 or 1, since February 2025
+- Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), UTC + 0 or 1, since December 2021
+- Chiemezuo Akujobi ([@chiemezuo](https://github.com/Chiemezuo), since February 2025
+- Kasey Kelly ([@kkellydesign](https://github.com/kkellydesign), since February 2025
 
 Past members:
 
