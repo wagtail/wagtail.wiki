@@ -4,18 +4,22 @@ New feature releases of Wagtail are released every three months. These releases 
 
 Here are planned future releases and currently-supported Wagtail versions. View the [Wagtail roadmap](https://wagtail.org/roadmap/) to learn about upcoming improvements.
 
-<!-- | 7.5\*          | 3 August 2026          | 3 November 2026     | 2 February 2027     | -->
-<!-- | **7.4\* LTS**  | 4 May 2026             | 3 August 2026       | 2 November 2026     | -->
+<!-- | 7.5\*          | 3 August 2026          | 3 November 2026     | 2 February 2027      | -->
+<!-- | **7.4\* LTS**  | 4 May 2026             | 3 August 2026       | 2 November 2026      | -->
 
-| Version        | Release date           | Active support      | Security support    |
-| -------------- |-----------------------:| -------------------:| -------------------:|
-| 7.3\*          | 2 February 2026        | 1 May 2026          | 3 August 2026       |
-| 7.2\*          | 3 November 2025        | 2 February 2026     | 5 May 2026          |
-| 7.1            | 4 August 2025          | 3 November 2025     | 2 February 2026     |
-| **7.0 LTS**    | **6 May 2025**         | **2 November 2026** | **2 November 2026** |
-| **6.3 LTS**    | **1 November 2024**    | **1 May 2026**      | **1 May 2026**      |
+| Version        | Release date           | Active support [1]  | Security support [2] |
+| -------------- |-----------------------:| -------------------:| -------------------: |
+| 7.3\*          | 2 February 2026        | 1 May 2026          | 3 August 2026        |
+| 7.2\*          | 3 November 2025        | 2 February 2026     | 5 May 2026           |
+| 7.1            | 4 August 2025          | 3 November 2025     | 2 February 2026      |
+| **7.0 LTS**    | **6 May 2025**         | **2 November 2026** | **2 November 2026**  |
+| **6.3 LTS**    | **1 November 2024**    | **1 May 2026**      | **1 May 2026**       |
 
-\*: Future version numbers are provisional. These may receive a major version number increment, depending on the extent of backwards-incompatible changes and significant UI differences.
+- \*: Future version numbers are provisional. These may receive a major version number increment, depending on the extent of backwards-incompatible changes and significant UI differences.
+- [1]: End date of fixes for security issues, data loss bugs, crashing bugs, major functionality bugs in newly-introduced features, regressions from older versions of Wagtail, and specific user interface & accessibility bugs.
+- [2]: End date of fixes for security issues and data loss bugs.
+
+For more details on what fixes are applied during the "active support" and "security support" periods, refer to the [supported versions in Wagtail's release process](https://docs.wagtail.org/en/latest/releases/release_process.html#supported-versions).
 
 ## Past versions
 
