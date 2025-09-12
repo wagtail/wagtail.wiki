@@ -36,3 +36,26 @@ Backends implement the following API:
   Performs a whole-word search.
 * `backend.autocomplete(query, model_or_queryset, fields=None, operator=None, order_by_relevance=True)`
   Performs an autocomplete (partial word match) search.
+
+## Indexes
+
+An index manages the storage for some subset of objects in the backend's data store. A backend can work with either a single index (as the database backends do) - in which case `get_index_for_model` and `get_index_for_object` will always return the same Index instance - or multiple indexes (as with the Elasticsearch backend, which operates a separate index for each base model). Partitioning objects across indexes by any criteria other than model is not currently supported - in other words, `get_index_for_object` is just a convenience wrapper around `get_index_for_model` and must always return the same index for all instances of the same model.
+
+All indexes are subclasses of `wagtailsearch.backends.base.BaseIndex`. In `BaseIndex` itself, all methods are null operations, so backends that do not store their own data (such as the fallback database backend, which queries the database directly) can use `BaseIndex` directly.
+
+Indexes implement the following API:
+
+* `index.add_model(model)`
+  Performs any configuration required for this index to accept documents of the given model.
+* `index.refresh()`
+  Performs any housekeeping required by the index so that recently-updated data is visible to searches.
+* `index.reset()`
+  Resets the index to its initial state, deleting all data.
+* `index.add_item(obj)`
+  Adds a single object to the index.
+* `index.add_items(model, items)`
+  Adds multiple objects of the same model to the index.
+* `index.delete_item(item)`
+  Deletes a single object from the index.
+
+Backends that manage a single index can define the attribute `index_class`; backends that manage multiple indexes should override `get_index_for_model` instead.
