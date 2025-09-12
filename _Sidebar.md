@@ -29,3 +29,7 @@ How To
 - [[PR triage]]
 - [[Updating PRs for linting changes]]
 - [[Python Package Maintenance Guidelines]]
+
+Reference
+
+- [[Wagtail Search developer docs]]
