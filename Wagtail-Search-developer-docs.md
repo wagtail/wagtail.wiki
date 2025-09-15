@@ -2,8 +2,11 @@
 
 The setting that controls all search behaviour. Multiple backends can be active at once; `WAGTAILSEARCH_BACKENDS` is a dict that provides a mapping from backend names to a dict of configuration options. At minimum this contains a backend named `default`; if this is not explicitly provided then a default of `{"BACKEND": "wagtailsearch.backends.database"}` will be implicitly used.
 
-`BACKEND` gives the dotted path to the module containing the backend class - in the form `wagtailsearch.backends.elasticsearch7` (preferred) or `wagtailsearch.backends.elasticsearch7.Elasticsearch7SearchBackend` (legacy), and is the only required item in the config options.
-`AUTO_UPDATE` (default: True) indicates whether the index should be updated automatically when a model instance is created, updated or deleted.
+Recognised options within a `WAGTAILSEARCH_BACKENDS` entry are:
+* `BACKEND` (required) - the dotted path to the module containing the backend class - in the form `wagtailsearch.backends.elasticsearch7` (preferred) or `wagtailsearch.backends.elasticsearch7.Elasticsearch7SearchBackend` (legacy)
+* `AUTO_UPDATE` (default: True) - indicates whether the index should be updated automatically when a model instance is created, updated or deleted
+* `INDEX` (default: `"default"`) - name of the index, or a prefix for index names in the case that the backend manages multiple indexes. What this is used for, if anything, is backend-specific.
+
 All other options are backend-specific.
 
 ## Backends
@@ -45,6 +48,8 @@ All indexes are subclasses of `wagtailsearch.backends.base.BaseIndex`. In `BaseI
 
 Indexes implement the following API:
 
+* `index.name`
+  A name for the index, assigned by the backend class. What this is used for, if anything, is backend-specific. However, if a backend manages multiple indexes, they must have distinct names (the `update_index` command relies on this).
 * `index.add_model(model)`
   Performs any configuration required for this index to accept documents of the given model.
 * `index.refresh()`
