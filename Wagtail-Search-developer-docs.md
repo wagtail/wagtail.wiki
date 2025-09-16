@@ -64,3 +64,31 @@ Indexes implement the following API:
   Deletes a single object from the index.
 
 Backends that manage a single index can define the attribute `index_class`; backends that manage multiple indexes should override `get_index_for_model` instead.
+
+## Anatomy of a search query
+
+The `search` and `autocomplete` methods of `BaseSearchBackend` delegate to the internal `_search` method, passing either `self.query_compiler_class` or `self.autocomplete_query_compiler_class` as an argument along with the existing ones passed to the public search method (`query`, `model_or_queryset`, `fields`, `operator`, `order_by_relevance`)
+
+The `_search` method ensures that both `model` and `queryset` are defined: `queryset` being set to `model.objects.all()` if a model was passed, and `model` being set to `queryset.model` if a queryset was defined. It then implements a couple of short-circuit cases, returning an `EmptySearchResults` object if `model` is not indexed or `query` is an empty string.
+
+If these short-circuit cases are not taken, it instantiates `query_compiler_class` passing `queryset`, `query`, `fields`, `operator` and `order_by_relevance`. It then calls `check()` on the compiler instance, allowing it to raise errors on invalid queries. If this passes, it instantiates and returns an instance of `self.results_class`, passing it the backend and query compiler objects. This resultset object emulates a Django queryset, allowing the results to be sliced and lazily performing the search only when the object is iterated / evaluated as a list, or `count()` is called on it.
+
+## Query compilers
+
+A query compiler object represents a search query translated into an expression that the search backend can understand, incorporating the necessary filters, ordering, and other query parameters originating from either the search query or the queryset. Query compilers are subclasses of `wagtailsearch.backends.base.BaseSearchQueryCompiler`.
+
+The base query compiler class implements the method `check()`, which is called by `BaseSearchBackend._search` prior to returning a results object. The `check()` method verifies that the search query satisfies the following conditions:
+
+1. All field names passed in the `fields` parameter exist as `SearchField` records on the model
+2. All fields used within filters on the passed `queryset` exist as `FilterField` records on the model
+3. The `order_by` clause on the passed `queryset` does not contain any expressions other than plain field names and their reversed counterparts (`"some_field"` and `"-some_field"`), unless the attribute `HANDLES_ORDER_BY_EXPRESSIONS = True` is set on the query compiler class
+4. All field names within the `order_by` clause on the passed `queryset` exist as `FilterField` records on the model
+
+Some of these checks are implemented using internal methods that backends may wish to re-use for constructing the final search query:
+
+* The check for filters is performed by calling `self._get_filters_from_queryset(check_only=True)`, which simply returns `None` if no invalid filters are found. This in turn is implemented by calling `self._get_filters_from_where_node(self.queryset.query.where, check_only=check_only)`, a recursive method which walks a subtree of the 'where' expression. Passing `check_only=False` (the default) allows the query compiler to build a backend-specific expression object as it walks the tree; for this to work, the query compiler must define the methods `self._process_lookup(field, lookup, value)`, `self._process_match_none()` and `self._connect_filters(filters, connector, negated)` to return the appropriate value objects for different node types.
+* The checks for `order_by` are performed by celling `self._get_order_by()`, which returns an iterable sequence of `(reverse, field)` tuples where `reverse` is a boolean indicating whether ordering on that field is reversed, and `field` is the `FilterField` instance.
+
+Currently, the Elasticsearch backend makes use of these methods to construct the search query. The database backends do not, as they simply run a modified version of the passed queryset, and thus have no need to reconstruct that query expression as a new data type.
+
+Performing the search is initiated by the search results class rather than the query compiler. The API through which the search results class and query compiler class communicate is internal to each backend, and the division of work between these classes will vary from one backend to another. In particular, the query compiler classes for the database backends implement a `search` method that is called by the search results object, while the Elasticsearch backend has the query compiler provide a `_get_es_body` method to return the query in JSON form which is then sent to Elasticsearch by the search results object.
