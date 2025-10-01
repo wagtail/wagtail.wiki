@@ -16,26 +16,22 @@ Current members: We’re [resuming activities in February 2025](https://wagtail.
 - Chiemezuo Akujobi ([@chiemezuo](https://github.com/Chiemezuo), UTC + 0, since February 2025
 - Kasey Kelly ([@kkellydesign](https://github.com/kkellydesign), UTC - 4, since February 2025
 - Matthew Westcott ([@gasman](https://github.com/gasman)), UTC + 0 or 1, since February 2025
-- Fabien Le Frapper ([@fabienheureux](https://github.com/fabienheureux)), UTC + 1 or 2, since February 2025
+- Fabien Le Frapper ([@fabienheureux](https://github.com/fabienheureux)), UTC + 1 or 2, since December 2021
 - Srishti Jaiswal ([@Srishti-j18](https://github.com/Srishti-j18)), UTC + 5:30, since February 2025
 - Hope Adoli ([@hopeadoli](https://github.com/hopeadoli)), UTC + 0, since February 2025
 - Marcos Irureta Goyena ([@irugoy](https://github.com/irugoy)), UTC - 3, since February 2025
 - Samatha Gajula ([@gajulasamatha](https://github.com/gajulasamatha)), UTC + 5:30, since February 2025
-- Ben Enright ([@benenright](https://github.com/benenright)), UTC + 0 or 1, since February 2025
-- LB (Ben Johnston) ([@lb-](https://github.com/lb-)), UTC + 10, since February 2025
+- Ben Enright ([@benenright](https://github.com/benenright)), UTC + 0 or 1, since February 2022
+- LB (Ben Johnston) ([@lb-](https://github.com/lb-)), UTC + 10, since December 2021
 
 Past members:
 
-- Thibaud Colas ([@thibaudcolas](https://github.com/thibaudcolas)), UTC + 0 or 1, since December 2021
 - Scott Cranfill ([@Scotchester](https://github.com/Scotchester)), UTC - 4 or 5, since December 2021
 - Naomi I. Morduch Toubman ([@nmorduch](https://github.com/nmorduch)), UTC - 4 or 5, since December 2021
-- LB (Ben Johnston) ([@lb-](https://github.com/lb-)), UTC + 10, since December 2021
-- Fabien Le Frapper ([@fabienheureux](https://github.com/fabienheureux)), UTC + 1 or 2, since December 2021
 - Coen van der Kamp ([@allcaps](https://github.com/allcaps)), UTC + 1 or 2, since December 2021
 - Steve Steinwand ([@stevedya](https://github.com/stevedya)), UTC - 7 or 8, since December 2021
 - Dawn Wages ([@dawnwages](https://github.com/dawnwages)), UTC - 4 or 5, since January 2022
 - Harris Lapiroff ([@harrislapiroff](https://github.com/harrislapiroff)), UTC - 4 or 5, since January 2022
-- Ben Enright ([@benenright](https://github.com/benenright)), UTC + 0 or 1, since February 2022
 - Karl Hobley ([@kaedroho](https://github.com/kaedroho)), UTC + 0 or 1, since April 2022
 - Paarth Agarwal ([@PaarthAgarwal](https://github.com/PaarthAgarwal), UTC + 5:30, since May 2022
 - Helen Chapman ([@helenb](https://github.com/helenb)), UTC + 0 or 1, since May 2022
