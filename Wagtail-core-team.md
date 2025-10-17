@@ -79,6 +79,8 @@ The Wagtail core team are:
   - Areas of interest: accessibility, community, documentation, frontend
 - Sébastien Corbin
   ([SebCorbin](https://github.com/SebCorbin))
+  - [RGOODS](https://rgoods.com/), France, [UTC+1/2](https://www.timeanddate.com/worldclock/france/nantes)
+  - Areas of interest: DX, performance, security, UX, l10n
 - Stefan Hammer
   ([th3hamm0r](https://github.com/th3hamm0r))
   - [wunderweiss](https://www.wunderweiss.com),
