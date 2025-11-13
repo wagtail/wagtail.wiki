@@ -1,4 +1,4 @@
-See GitHub’s [Working with saved replies](https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies).
+See GitHub’s [Working with saved replies](https://docs.github.com/en/get-started/writing-on-github/working-with-saved-replies). We provide stock replies for different common triage scenarios:
 
 ## Issue triage
 
