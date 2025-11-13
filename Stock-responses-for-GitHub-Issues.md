@@ -48,18 +48,8 @@ I'll close this issue for now, as we need more details before we can investigate
 
 See also [Why you shouldn't ask to be assigned an issue](https://github.com/wagtail/wagtail/wiki/Why-you-shouldn't-ask-to-be-assigned-an-issue).
 
-#### First request on an issue
-
 ```
-Thanks for your interest @...! We do not assign issues outside of the core team - anyone is free to work on any issue. Now that you've expressed an interest, other people may choose to hold off on picking this up, but they are not required to.
-
-We recommend thoroughly reading https://docs.wagtail.org/en/latest/contributing/first_contribution_guide.html before making your first contribution. You may also wish to join [our #new-contributors channel on Slack](https://github.com/wagtail/wagtail/wiki/Slack).
-```
-
-#### Subsequent requests
-
-```
-Thanks for your interest @...! As you can see above, <n> people have already expressed an interest in working on this, so it's likely that you would be duplicating those existing efforts. Nevertheless, if you're OK with this, you can proceed.
+@... You are welcome to work on any issue that isn't already being worked on - you don't have to ask to be assigned. Please see https://github.com/wagtail/wagtail/wiki/Why-you-shouldn't-ask-to-be-assigned-an-issue
 ```
 
 ### Claiming an issue with an existing PR
