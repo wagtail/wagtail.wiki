@@ -4,9 +4,13 @@ See GitHub’s [Working with saved replies](https://docs.github.com/en/get-start
 
 ### Support request
 
+<details>
+
 ```
 Hi @... - please use [Stack Overflow or the #support channel in the Wagtail Slack](https://docs.wagtail.io/en/stable/support.html) for support queries.
 ```
+
+</details
 
 ### No steps to reproduce
 
