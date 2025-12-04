@@ -29,6 +29,7 @@ All of Wagtail’s major and minor releases to date, in support and out of suppo
 
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
+| 7.2            | 5 November 2025        | 2 February 2026     | 5 May 2026          |
 | 7.1            | 4 August 2025          | 5 November 2025     | 2 February 2026     |
 | **7.0 LTS**    | **6 May 2025**         | **2 November 2026** | **2 November 2026** |
 | 6.4            | 3 February 2025        | 6 May 2025          | 4 August 2025       |
