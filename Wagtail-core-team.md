@@ -73,7 +73,7 @@ The Wagtail core team are:
   - Areas of interest: architecture, backend, frontend, snippets
 - Scott Cranfill
   ([scotchester](https://github.com/scotchester))
-  - [JPL](https://www.jpl.nasa.gov) (formerly [CFPB](https://www.consumerfinance.gov)),
+  - [Compiler](https://compiler.la) (formerly [JPL](https://www.jpl.nasa.gov) and [CFPB](https://www.consumerfinance.gov)),
     USA,
     [UTC-4/5](https://www.timeanddate.com/time/zone/usa/new-york)
   - Areas of interest: accessibility, community, documentation, frontend
