@@ -26,6 +26,7 @@ How To
 - [[Edit ephemeral Squash sites]]
 - [[Managing Wagtail translations]]
 - [[Nightly testing of official plugins]]
+  - [[Packages canary testing]]
 - [[PR triage]]
 - [[Updating PRs for linting changes]]
 - [[Python Package Maintenance Guidelines]]
