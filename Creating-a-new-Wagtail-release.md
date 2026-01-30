@@ -16,6 +16,7 @@
 * `CHANGELOG.txt` should contain a section for the new release.
 * The minor version of the release should be listed in the 'compatible Django / Python versions' table in `docs/releases/upgrading.md`.
 * Update translation files.
+  * Only do this for the `main` branch and the latest `stable/A.B.x` branch available on GitHub. Some strings in older versions may no longer be available on Transifex.
   * See https://github.com/wagtail/wagtail/wiki/Managing-Wagtail-translations#fetching-new-translations-from-transifex.
 * **For a release candidate:**
   * **Generate new translation strings**
