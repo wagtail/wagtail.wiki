@@ -54,6 +54,7 @@
     * `CHANGELOG.txt`
     * the release notes page in `docs/releases/`
 * Confirm that the latest revision is passing on [GitHub Actions CI](https://github.com/wagtail/wagtail/actions)
+  * The job that tests against Django's `main` branch may no longer pass for older releases. This is normal.
 
 You can do the above steps with your existing clone of the Wagtail repository.
 
