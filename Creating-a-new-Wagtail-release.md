@@ -91,8 +91,12 @@ This will create a `.tar.gz` package and a `.whl` package in the 'dist' director
 ```bash
 mkvirtualenv wagtailinstalltest
 pip install /path/to/wagtail-x.x.x.whl
+```
+
+```bash
 wagtail start myproject
 cd myproject
+python -m pip install -r requirements.txt
 ./manage.py migrate
 ./manage.py createsuperuser
 ./manage.py runserver
