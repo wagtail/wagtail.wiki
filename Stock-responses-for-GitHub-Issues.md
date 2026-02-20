@@ -49,7 +49,7 @@ I'll close this issue for now, as we need more details before we can investigate
 See also [Why you shouldn't ask to be assigned an issue](https://github.com/wagtail/wagtail/wiki/Why-you-shouldn't-ask-to-be-assigned-an-issue).
 
 ```
-@... You are welcome to work on any issue that isn't already being worked on - you don't have to ask to be assigned. Please see https://github.com/wagtail/wagtail/wiki/Why-you-shouldn't-ask-to-be-assigned-an-issue
+Thanks for your interest @...! You are welcome to work on any issue that isn't already being worked on - you don't have to ask to be assigned. Please see https://github.com/wagtail/wagtail/wiki/Why-you-shouldn't-ask-to-be-assigned-an-issue
 ```
 
 ### Claiming an issue with an existing PR
