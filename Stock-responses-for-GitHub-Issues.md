@@ -67,3 +67,11 @@ Hi @... - thanks for the contribution! However, there is already an open PR for 
 
 I'd recommend reading https://docs.wagtail.org/en/latest/contributing/first_contribution_guide.html, particularly point 6. Best of luck for your future contributions!
 ```
+
+### AI slop
+
+```
+It's now clear that you're submitting work produced by an AI assistant, without disclosing it or making any attempt to verify or understand the changes yourself. This violates [our AI usage guidelines](https://docs.wagtail.org/en/latest/contributing/general_guidelines.html#use-of-generative-ai) and wastes the time of Wagtail's maintainers.
+
+Please stop this, or you will be banned from this organisation.
+```
