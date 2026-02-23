@@ -30,9 +30,9 @@ Interested in contributing to Wagtail? Join [#new-contributors](https://wagtailc
 
 For developers participating in the Google Summer of Code program, please use [wagtail/gsoc Discussions](https://github.com/wagtail/gsoc/discussions) instead.
 
-### #outreachy
+### #gsoc
 
-For participants to the [Outreachy 2023 programme](https://wagtail.org/outreachy/), and anyone interested in supporting them.
+For participants to the [Google Summer of Code](https://wagtail.org/gsoc/), and anyone interested in supporting them.
 
 ## Alternatives
 
