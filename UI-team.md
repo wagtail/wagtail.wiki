@@ -3,7 +3,7 @@ Find us in [#ui on Slack](https://app.slack.com/client/T0K33F93J/C0P6APKH9).
 
 ## Team charter
 
-The team’s membership is open to all, introduce yourself in [#ui on Slack](https://app.slack.com/client/T0K33F93J/C0P6APKH9) if you’re interested in joining. We currently operate with a membership term of 6 months, so people can commit for a short term, and then decide to proceed or stop.
+The team’s membership is open to all, but we are currently not accepting new members. If you are interested, feel free to have UI-related discussions in [#ui on Slack](https://app.slack.com/client/T0K33F93J/C0P6APKH9). We currently operate with a membership term of 6 months, so people can commit for a short term, and then decide to proceed or stop.
 
 We meet every two weeks on Wednesday at 3pm UK time via Google Meet. We may occasionally switch to a different slot to offer times that work better for other members. Between meetings, we keep track of our work on Slack, [meeting notes/agenda](https://docs.google.com/document/d/1SRXjlZ3_f48XGpJrtUaNO80sz_qp_ECAs2p0gFZAO0g/edit), and via a [UI team project board](https://github.com/wagtail/wagtail/projects/13).
 
