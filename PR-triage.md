@@ -31,7 +31,6 @@ PRs that are ready for review should be assigned to a reviewer. The following li
  - Matt Westcott @gasman
  - Coen van der Kamp @allcaps
  - Dan Braghis @zerolab
- - LB @lb-
 
 Note: If you don't know the best person for the review, feel free to assign a random person. The reviewer is responsible for either reviewing the PR or passing it on to someone else on the list.
 
