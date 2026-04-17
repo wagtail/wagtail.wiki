@@ -41,6 +41,8 @@ The Wagtail core team are:
 - Kalob Taulien ([KalobTaulien](https://github.com/kalobtaulien))
   - Canada, [UTC-6/7](https://www.timeanddate.com/worldclock/canada/edmonton)
   - Areas of interest: backend, community, documentation
+- Lasse Schmieding
+  - ...
 - LB Johnston
   ([lb-](https://github.com/lb-))
   - [lb.ee](https://lb.ee),
