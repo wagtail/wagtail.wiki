@@ -29,7 +29,7 @@ How To
   - [[Packages canary testing]]
 - [[PR triage]]
 - [[Updating PRs for linting changes]]
-- [[Python Package Maintenance Guidelines]]
+- [Package Maintenance Guidelines](https://wagtail.org/package-guidelines/)
 
 Reference
 
