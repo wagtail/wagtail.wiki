@@ -1,1 +1,0 @@
-Our application for 2023 has been accepted! Please head over to the new [wagtail.org/gsoc](https://wagtail.org/gsoc) for Wagtail's all things Google Summer of Code.
