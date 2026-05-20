@@ -3,7 +3,6 @@
 - [[Slack]]
 - [[Release schedule]]
 - [Roadmap](https://wagtail.org/roadmap/)
-- [Google Summer of Code](https://github.com/wagtail/gsoc)
 
 Teams
 
