@@ -62,6 +62,13 @@ All of Wagtail’s major and minor releases to date, in support and out of suppo
 | 1.8 LTS        | December 2016          | August 2017         | August 2017         |
 | 1.4 LTS        | March 2016             | December 2016       | December 2016       |
 | 0.8 LTS        | November 2014          | March 2016          | March 2016          |
+| 0.7            | October 2014           | November 2014       | November 2014       |
+| 0.6            | September 2014         | October 2014        | October 2014        |
+| 0.5            | August 2014            | September 2014      | September 2014      |
+| 0.4            | July 2014              | August 2014         | August 2014         |
+| 0.3            | May 2014               | July 2014           | July 2014           |
+| 0.2            | March 2014             | May 2014            | May 2014            |
+| 0.1            | February 2014          | March 2014          | March 2014          |
 
 Exceptionally, with 2.0 introducing breaking changes, 1.13 was designated as LTS in addition to 1.12.
 
