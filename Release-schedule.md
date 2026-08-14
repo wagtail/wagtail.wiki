@@ -12,9 +12,9 @@ Here are planned future releases and currently-supported Wagtail versions. View 
 | Version        | Release date           | Active support [1]  | Security support [2] |
 | -------------- |-----------------------:| -------------------:| -------------------: |
 | 8.1\*          | 2 November 2026        | 2 February 2027     | 4 May 2027           |
-| 8.0\*          | 3 August 2026          | 3 November 2026     | 2 February 2027      |
+| 8.0\*          | 25 August 2026          | 3 November 2026     | 2 February 2027      |
 | **7.4 LTS**    | **4 May 2026**         | **2 November 2027** | **2 November 2027**  |
-| 7.3            | 2 February 2026        | 4 May 2026          | 3 August 2026        |
+| 7.3            | 2 February 2026        | 4 May 2026          | 25 August 2026        |
 | **7.0 LTS**    | **6 May 2025**         | **2 November 2026** | **2 November 2026**  |
 
 - \*: Future version numbers are provisional. These may receive a major version number increment, depending on the extent of backwards-incompatible changes and significant UI differences.
@@ -30,7 +30,7 @@ All of Wagtail’s major and minor releases to date, in support and out of suppo
 | Version        | Release date           | Active support      | Security support    |
 | -------------- |-----------------------:| -------------------:| -------------------:|
 | **7.4 LTS**    | **4 May 2026**         | **2 November 2027** | **2 November 2027** |
-| 7.3            | 2 February 2026        | 4 May 2026          | 3 August 2026       |
+| 7.3            | 2 February 2026        | 4 May 2026          | 25 August 2026       |
 | 7.2            | 5 November 2025        | 2 February 2026     | 4 May 2026          |
 | 7.1            | 4 August 2025          | 5 November 2025     | 2 February 2026     |
 | **7.0 LTS**    | **6 May 2025**         | **2 November 2026** | **2 November 2026** |
