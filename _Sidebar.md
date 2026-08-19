@@ -28,6 +28,7 @@ How To
 - [[PR triage]]
 - [[Updating PRs for linting changes]]
 - [Package Maintenance Guidelines](https://wagtail.org/package-guidelines/)
+- [[Agentic engineering setup]]
 
 Reference
 
