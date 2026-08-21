@@ -44,6 +44,8 @@ Use [AgentsView](https://www.agentsview.io/) to track your personal usage across
 4.  Provide automated verification for AI agents so they complete tasks more reliably.
 5.  Use more advanced prompting techniques to get better results out of smaller models.
 
+Note: AgentsView reports correct token counts for a wide range of agents. Costs are indicative only, they are based on [manually-updated LiteLLM data](https://github.com/BerriAI/litellm/commits/main/model_prices_and_context_window.json) that will always be out of sync with inference providers.
+
 ## Harness configurations
 
 ### Pi coding agent
