@@ -22,11 +22,12 @@ Recommended IDEs:
 
 **Expect to change models every 2-3 months**. TensorX has [great options](https://tensorx.ai/models/) and they change often. See [comparing open weight AI models](https://wagtail.org/blog/comparing-open-weight-ai-models-and-providers/) for the rationale.
 
-Current recommendations (2026-08-13):
+Current recommendations (2026-08-23):
 
--   [DeepSeek V4 Flash](https://tensorx.ai/models/deepseek--deepseek-v4-flash-0731/) whenever possible (capable, cheap, fast). **This model requires reasoning to provide competitive results**. Make sure your harness can set thinking/reasoning to "high" or "max" effort for the best results.
--   [Kimi K3](https://tensorx.ai/models/moonshotai--kimi-k3/) for more demanding tasks.
--   TBC: DeepSeek V4 Pro / GLM 5.3 / Qwen 3.8
+-   [DeepSeek V4 Flash](https://tensorx.ai/models/deepseek--deepseek-v4-flash-0731/) for 90% of tasks (capable, cheap, fast). **This model requires reasoning to provide competitive results**. Make sure your harness can set thinking/reasoning to "high" or "max" effort for the best results.
+-   [Qwen 3.8](https://tensorx.ai/models/qwen--qwen3.8-2.4t-a95b/) for the top 10% of more demanding tasks.
+-   [Kimi K3](https://tensorx.ai/models/moonshotai--kimi-k3/) for the top 1% where nothing else works.
+-   TBC: DeepSeek V4 Pro / GLM 5.3
 
 ## Monitor your usage and its cost
 
@@ -64,13 +65,27 @@ pi doesn’t automatically detect TensorX as a provider. Follow their [Custom Mo
           "id": "moonshotai/kimi-k3",
           "name": "Kimi K3",
           "reasoning": true,
-          "input": ["text"],
+          "input": ["text", "image"],
           "contextWindow": 1048576,
           "maxTokens": 32768,
           "cost": {
             "input": 3,
             "output": 15,
             "cacheRead": 0.75,
+            "cacheWrite": 0
+          }
+        },
+       {
+          "id": "qwen/qwen3.8-2.4t-a95b",
+          "name": "Qwen 3.8",
+          "reasoning": true,
+          "input": ["text"],
+          "contextWindow": 262144,
+          "maxTokens": 32768,
+          "cost": {
+            "input": 2.5,
+            "output": 6,
+            "cacheRead": 0.6,
             "cacheWrite": 0
           }
         },
@@ -151,6 +166,17 @@ VS Code does not auto-detect models, so we need to specificy the exact configura
         "thinking": true,
         "supportsReasoningEffort": ["none", "low", "high", "max"],
         "maxInputTokens": 1048576,
+        "maxOutputTokens": 16384
+      },
+      {
+        "id": "qwen/qwen3.8-2.4t-a95b",
+        "name": "Qwen 3.8",
+        "url": "https://api.tensorx.ai/v1",
+        "toolCalling": true,
+        "vision": false,
+        "thinking": true,
+        "supportsReasoningEffort": ["low", "medium", "xhigh"],
+        "maxInputTokens": 262144,
         "maxOutputTokens": 16384
       },
       {
