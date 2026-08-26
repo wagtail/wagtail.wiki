@@ -1,4 +1,4 @@
-Working group status: retired, _was active from February 2024 until November 2024_
+Working group status: **retired**, was active from February 2024 until around November 2024
 
 The accessible image model working group was created improve the accessibility of images in Wagtail.
 
