@@ -1,4 +1,4 @@
-Working group status: _active since February 2024_
+Working group status: retired, _was active from February 2024 until November 2024_
 
 The accessible image model working group was created improve the accessibility of images in Wagtail.
 
@@ -29,12 +29,10 @@ The working group consists of the following members:
 - Matt Westcott (@gasman)
 - Thibaud Colas (@thibaudcolas)
 
-## Meeting notes
-
-TODO: add link to notes
-
 ## History
 
+- 2025/02 - [improvements to `ImageBlock` shipped in Wagtail v6.4](https://docs.wagtail.org/en/stable/releases/6.4.html#alt-text-improvements)
+- 2024/11 – shipped [`ImageBlock` with alt text support in Wagtail v6.3](https://docs.wagtail.org/en/stable/releases/6.3.html#imageblock-with-alt-text-support)
 - 2024/02 – working group founded
 
 
