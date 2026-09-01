@@ -32,13 +32,13 @@ Current recommendations (2026-09-01):
 Make sure your harness is set up to report on tokens usage, cache hit rates, and costs, with the correct cost rates per TensorX docs. We recommend a personal budget of:
 
 -   $100 per month
--   This translates to 833M total tokens per month with an efficient model
--   Or 38M tokens per month with a flagship model.
+-   This translates to 1B+ total tokens per month with an efficient model
+-   Or 30-50M tokens per month with a flagship model.
 
 Use [AgentsView](https://www.agentsview.io/) to track your personal usage across projects / providers / models. Tips to more efficiently use AI:
 
 1.  Write scripts with code for tasks that could be deterministic and AI-free.
-2.  Use smaller models like DeepSeek V4 Flash.
+2.  Use smaller models like GLM 5.3 Flash.
 3.  Switch to more recent and efficient models.
 4.  Provide automated verification for AI agents so they complete tasks more reliably.
 5.  Use more advanced prompting techniques to get better results out of smaller models.
