@@ -22,12 +22,10 @@ Recommended IDEs:
 
 **Expect to change models every 2-3 months**. TensorX has [great options](https://tensorx.ai/models/) and they change often. See [comparing open weight AI models](https://wagtail.org/blog/comparing-open-weight-ai-models-and-providers/) for the rationale.
 
-Current recommendations (2026-08-23):
+Current recommendations (2026-09-01):
 
--   [DeepSeek V4 Flash](https://tensorx.ai/models/deepseek--deepseek-v4-flash-0731/) for 90% of tasks (capable, cheap, fast). **This model requires reasoning to provide competitive results**. Make sure your harness can set thinking/reasoning to "high" or "max" effort for the best results.
--   [Qwen 3.8](https://tensorx.ai/models/qwen--qwen3.8-2.4t-a95b/) for the top 10% of more demanding tasks.
--   [Kimi K3](https://tensorx.ai/models/moonshotai--kimi-k3/) for the top 1% where nothing else works.
--   TBC: DeepSeek V4 Pro / GLM 5.3
+-   [GLM 5.3 Flash](https://tensorx.ai/models/z-ai--glm-5.3-flash/) for 90% of tasks (capable, cheap, fast). **This model requires reasoning to provide competitive results**. Make sure your harness can set thinking/reasoning to "high" or "max" effort for the best results.
+-   [GLM 5.3](https://tensorx.ai/models/z-ai--glm-5.3/) for the top 10% of more demanding tasks.
 
 ## Monitor your usage and its cost
 
@@ -53,7 +51,7 @@ Note: AgentsView reports correct token counts for a wide range of agents. Costs 
 
 pi doesn’t automatically detect TensorX as a provider. Follow their [Custom Models](https://pi.dev/docs/latest/models) documentation.
 
-```
+```json
 {
   "providers": {
     "TensorX": {
@@ -61,34 +59,6 @@ pi doesn’t automatically detect TensorX as a provider. Follow their [Custom Mo
       "api": "openai-completions",
       "apiKey": "${TENSORX_API_KEY}",
       "models": [
-        {
-          "id": "moonshotai/kimi-k3",
-          "name": "Kimi K3",
-          "reasoning": true,
-          "input": ["text", "image"],
-          "contextWindow": 1048576,
-          "maxTokens": 32768,
-          "cost": {
-            "input": 3,
-            "output": 15,
-            "cacheRead": 0.75,
-            "cacheWrite": 0
-          }
-        },
-       {
-          "id": "qwen/qwen3.8-2.4t-a95b",
-          "name": "Qwen 3.8",
-          "reasoning": true,
-          "input": ["text"],
-          "contextWindow": 262144,
-          "maxTokens": 32768,
-          "cost": {
-            "input": 2.5,
-            "output": 6,
-            "cacheRead": 0.6,
-            "cacheWrite": 0
-          }
-        },
         {
           "id": "deepseek/deepseek-v4-flash-0731",
           "name": "DeepSeek V4 Flash",
@@ -100,6 +70,72 @@ pi doesn’t automatically detect TensorX as a provider. Follow their [Custom Mo
             "input": 0.25,
             "output": 0.3,
             "cacheRead": 0.06,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3-flash",
+          "name": "GLM 5.3 Flash",
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
+          "maxTokens": 32768,
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": null,
+            "max": "max"
+          },
+          "cost": {
+            "input": 0.2,
+            "output": 0.5,
+            "cacheRead": 0.05,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "z-ai/glm-5.3",
+          "name": "GLM 5.3",
+          "input": ["text"],
+          "contextWindow": 1048576,
+          "maxTokens": 32768,
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": null,
+            "max": "max"
+          },
+          "cost": {
+            "input": 1.75,
+            "output": 4.5,
+            "cacheRead": 0.44,
+            "cacheWrite": 0
+          }
+        },
+        {
+          "id": "qwen/qwen3.8-flash-next",
+          "name": "Qwen 3.8 Flash Next",
+          "input": ["text", "image"],
+          "contextWindow": 262144,
+          "maxTokens": 32768,
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "minimal": null,
+            "low": "low",
+            "medium": "medium",
+            "high": null,
+            "xhigh": "xhigh",
+            "max": null
+          },
+          "cost": {
+            "input": 0.2,
+            "output": 0.5,
+            "cacheRead": 0.05,
             "cacheWrite": 0
           }
         }
@@ -140,7 +176,7 @@ Environment variables example:
 ```
 export OCR_LLM_URL=$TENSORX_BASE_URL
 export OCR_LLM_TOKEN=$TENSORX_API_KEY
-export OCR_LLM_MODEL=deepseek/deepseek-v4-flash-0731
+export OCR_LLM_MODEL=z-ai/glm-5.3-flash
 ```
 
 Use `ocr llm test` to check all is working.
@@ -169,26 +205,26 @@ VS Code does not auto-detect models, so we need to specificy the exact configura
         "maxOutputTokens": 16384
       },
       {
-        "id": "qwen/qwen3.8-2.4t-a95b",
-        "name": "Qwen 3.8",
-        "url": "https://api.tensorx.ai/v1",
-        "toolCalling": true,
-        "vision": false,
-        "thinking": true,
-        "supportsReasoningEffort": ["low", "medium", "xhigh"],
-        "maxInputTokens": 262144,
-        "maxOutputTokens": 16384
-      },
-      {
-        "id": "moonshotai/kimi-k3",
-        "name": "Kimi K3",
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
         "url": "https://api.tensorx.ai/v1",
         "toolCalling": true,
         "vision": true,
         "thinking": true,
         "supportsReasoningEffort": ["low", "high", "max"],
         "maxInputTokens": 1048576,
-        "maxOutputTokens": 131072
+        "maxOutputTokens": 16384
+      },
+      {
+        "id": "z-ai/glm-5.3",
+        "name": "GLM 5.3",
+        "url": "https://api.tensorx.ai/v1",
+        "toolCalling": true,
+        "vision": true,
+        "thinking": true,
+        "supportsReasoningEffort": ["low", "high", "max"],
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 16384
       }
     ]
   }
