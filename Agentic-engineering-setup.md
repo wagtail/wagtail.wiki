@@ -1,6 +1,6 @@
 # Agentic engineering setup
 
-This guidance is based on our [agentic engineering recommendations](https://wagtail.org/ai/agentic-engineering-recommendations/), for people who want to follow [Wagtail’s AI guiding principles](https://wagtail.org/ai/ai-guiding-principles/).
+This guidance is based on our [agentic engineering recommendations](https://wagtail.org/ai/agentic-engineering-recommendations/), for people who want to follow [Wagtail’s AI guiding principles](https://wagtail.org/ai/ai-guiding-principles/). Use that website page for high-level recommendations, and this page for more specific setup instructions.
 
 ## Harness configurations
 
