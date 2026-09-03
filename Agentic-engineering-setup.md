@@ -1,55 +1,12 @@
 # Agentic engineering setup
 
-We [chose TensorX for AI inference](https://wagtail.org/blog/comparing-open-weight-ai-models-and-providers/). Here is guidance on how to use it. This guidance is also suitable for any other provider with comparable models.
-
-## Pick a harness for SWE
-
-We recommend using a harness that has good support for multiple inference providers. This will allow you to easily switch between TensorX models and those of Anthropic or OpenAI on occasion.
-
-Recommended CLI harnesses:
-
--   [OpenCode](https://opencode.ai/). Automatically configures [TensorX models via the models.dev database](https://models.dev/providers/tensorx/).
--   [pi](https://pi.dev/). Requires manual [custom models](https://pi.dev/docs/latest/models) configuration.
--   [Open Code Review](https://open-codereview.ai/). For code review only.
--   **Add any other recommendations?** The most important factor is support for multiple providers, with the OpenAPI Chat Completions API.
-
-Recommended IDEs:
-
--   VS Code. Requires [manual models configuration](https://code.visualstudio.com/docs/agent-customization/language-models#_manage-language-models).
--   Other recommendations welcome!
-
-## Pick a model for SWE
-
-**Expect to change models every 2-3 months**. TensorX has [great options](https://tensorx.ai/models/) and they change often. See [comparing open weight AI models](https://wagtail.org/blog/comparing-open-weight-ai-models-and-providers/) for the rationale.
-
-Current recommendations (2026-09-01):
-
--   [GLM 5.3 Flash](https://tensorx.ai/models/z-ai--glm-5.3-flash/) for 90% of tasks (capable, cheap, fast). **This model requires reasoning to provide competitive results**. Make sure your harness can set thinking/reasoning to "high" or "max" effort for the best results.
--   [GLM 5.3](https://tensorx.ai/models/z-ai--glm-5.3/) for the top 10% of more demanding tasks.
-
-## Monitor your usage and its cost
-
-Make sure your harness is set up to report on tokens usage, cache hit rates, and costs, with the correct cost rates per TensorX docs. We recommend a personal budget of:
-
--   $100 per month
--   This translates to 1B+ total tokens per month with an efficient model
--   Or 30-50M tokens per month with a flagship model.
-
-Use [AgentsView](https://www.agentsview.io/) to track your personal usage across projects / providers / models. Tips to more efficiently use AI:
-
-1.  Write scripts with code for tasks that could be deterministic and AI-free.
-2.  Use smaller models like GLM 5.3 Flash.
-3.  Switch to more recent and efficient models.
-4.  Provide automated verification for AI agents so they complete tasks more reliably.
-5.  Use more advanced prompting techniques to get better results out of smaller models.
-
-Note: AgentsView reports correct token counts for a wide range of agents. Costs are indicative only, they are based on [manually-updated LiteLLM data](https://github.com/BerriAI/litellm/commits/main/model_prices_and_context_window.json) that will always be out of sync with inference providers.
+This guidance is based on our [agentic engineering recommendations](https://wagtail.org/ai/agentic-engineering-recommendations/), for people who want to follow [Wagtail’s AI guiding principles](https://wagtail.org/ai/ai-guiding-principles/).
 
 ## Harness configurations
 
 ### Pi coding agent
 
-pi doesn’t automatically detect TensorX as a provider. Follow their [Custom Models](https://pi.dev/docs/latest/models) documentation.
+Here is an example with [TensorX models](https://tensorx.ai/models/), which pi doesn’t automatically detect as a provider. Follow the [pi Custom Models](https://pi.dev/docs/latest/models) documentation.
 
 ```json
 {
