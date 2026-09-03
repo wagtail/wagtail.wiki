@@ -106,7 +106,7 @@ Here is an example with [TensorX models](https://tensorx.ai/models/), which pi d
 
 OpenCode auto-detects models provided by TensorX. You can spend time to [Configure models](https://opencode.ai/docs/models/#configure-models) to avoid listing every single option but it's not needed. Sample configuration:
 
-```
+```json
 {
   "$schema": "https://opencode.ai/config.json",
   "provider": {
@@ -130,7 +130,7 @@ Setting it up is very simple,
 
 Environment variables example:
 
-```
+```bash
 export OCR_LLM_URL=$TENSORX_BASE_URL
 export OCR_LLM_TOKEN=$TENSORX_API_KEY
 export OCR_LLM_MODEL=z-ai/glm-5.3-flash
