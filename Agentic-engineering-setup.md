@@ -142,7 +142,7 @@ Use `ocr llm test` to check all is working.
 
 VS Code does not auto-detect models, so we need to specificy the exact configuration options. See their [Model configuration reference](https://code.visualstudio.com/docs/agent-customization/language-models#_model-configuration-reference).
 
-```
+```json
 [
   {
     "name": "TensorX",
