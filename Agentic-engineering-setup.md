@@ -119,6 +119,23 @@ OpenCode auto-detects models provided by TensorX. You can spend time to [Configu
 }
 ```
 
+### omp
+
+Follow the official [models and providers configuration](https://github.com/can1357/oh-my-pi/blob/main/docs/models.md#model-and-provider-configuration-modelsyml--modelsyaml). Sample configuration:
+
+```yaml
+providers:
+  TensorX:
+    baseUrl: https://api.tensorx.ai/
+    apiKey: TENSORX_API_KEY
+    api: openai-completions
+    authHeader: true
+    auth: apiKey
+    disableStrictTools: false
+    discovery:
+      type: openai-models-list
+```
+
 ### Open Code Review
 
 Setting it up is very simple,
