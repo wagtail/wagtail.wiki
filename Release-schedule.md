@@ -10,6 +10,7 @@ Here are planned future releases and currently-supported Wagtail versions. View 
 
 | Version        | Release date           | Active support [1]  | Security support [2] |
 | -------------- |-----------------------:| -------------------:| -------------------: |
+| **8.3\* LTS**  | **4 May 2027**         | **6 November 2028** | **6 November 2028**  |
 | 8.2\*          | 2 February 2027        | 4 May 2027          | 2 August 2027        |
 | 8.1            | 2 November 2026        | 2 February 2027     | 4 May 2027           |
 | 8.0            | 25 August 2026         | 3 November 2026     | 2 February 2027      |
