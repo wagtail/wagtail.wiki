@@ -130,17 +130,6 @@ VS Code does not auto-detect models, so we need to specificy the exact configura
     "apiType": "chat-completions",
     "models": [
       {
-        "id": "deepseek/deepseek-v4-flash-0731",
-        "name": "DeepSeek V4 Flash",
-        "url": "https://api.tensorx.ai/v1",
-        "toolCalling": true,
-        "vision": false,
-        "thinking": true,
-        "supportsReasoningEffort": ["none", "low", "high", "max"],
-        "maxInputTokens": 1048576,
-        "maxOutputTokens": 16384
-      },
-      {
         "id": "z-ai/glm-5.3-flash",
         "name": "GLM 5.3 Flash",
         "url": "https://api.tensorx.ai/v1",
