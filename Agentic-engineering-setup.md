@@ -15,20 +15,6 @@ Here is an example with [TensorX models](https://tensorx.ai/models/), which pi d
       "apiKey": "${TENSORX_API_KEY}",
       "models": [
         {
-          "id": "deepseek/deepseek-v4-flash-0731",
-          "name": "DeepSeek V4 Flash",
-          "reasoning": true,
-          "input": ["text"],
-          "contextWindow": 1048576,
-          "maxTokens": 32768,
-          "cost": {
-            "input": 0.25,
-            "output": 0.3,
-            "cacheRead": 0.06,
-            "cacheWrite": 0
-          }
-        },
-        {
           "id": "z-ai/glm-5.3-flash",
           "name": "GLM 5.3 Flash",
           "input": ["text", "image"],
@@ -69,28 +55,6 @@ Here is an example with [TensorX models](https://tensorx.ai/models/), which pi d
             "input": 1.75,
             "output": 4.5,
             "cacheRead": 0.44,
-            "cacheWrite": 0
-          }
-        },
-        {
-          "id": "qwen/qwen3.8-flash-next",
-          "name": "Qwen 3.8 Flash Next",
-          "input": ["text", "image"],
-          "contextWindow": 262144,
-          "maxTokens": 32768,
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "minimal": null,
-            "low": "low",
-            "medium": "medium",
-            "high": null,
-            "xhigh": "xhigh",
-            "max": null
-          },
-          "cost": {
-            "input": 0.2,
-            "output": 0.5,
-            "cacheRead": 0.05,
             "cacheWrite": 0
           }
         }
