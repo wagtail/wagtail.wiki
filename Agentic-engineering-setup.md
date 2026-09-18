@@ -121,7 +121,7 @@ OpenCode auto-detects models provided by TensorX. You can spend time to [Configu
 
 ### omp
 
-Follow the official [models and providers configuration](https://github.com/can1357/oh-my-pi/blob/main/docs/models.md#model-and-provider-configuration-modelsyml--modelsyaml). Sample configuration:
+Follow the official [models and providers configuration](https://omp.sh/docs/custom-models). Sample configuration:
 
 ```yaml
 providers:
