@@ -15,8 +15,8 @@ Here is an example with [TensorX models](https://tensorx.ai/models/), which pi d
       "apiKey": "${TENSORX_API_KEY}",
       "models": [
         {
-          "id": "z-ai/glm-5.3-flash",
-          "name": "GLM 5.3 Flash",
+          "id": "deepseek/deepseek-v4.1-flash-1017",
+          "name": "DeepSeek V4.1 Flash 1017",
           "input": ["text", "image"],
           "contextWindow": 1048576,
           "maxTokens": 32768,
@@ -112,7 +112,7 @@ Environment variables example:
 ```bash
 export OCR_LLM_URL=$TENSORX_BASE_URL
 export OCR_LLM_TOKEN=$TENSORX_API_KEY
-export OCR_LLM_MODEL=z-ai/glm-5.3-flash
+export OCR_LLM_MODEL=deepseek/deepseek-v4.1-flash-1017
 ```
 
 Use `ocr llm test` to check all is working.
@@ -130,8 +130,8 @@ VS Code does not auto-detect models, so we need to specificy the exact configura
     "apiType": "chat-completions",
     "models": [
       {
-        "id": "z-ai/glm-5.3-flash",
-        "name": "GLM 5.3 Flash",
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
         "url": "https://api.tensorx.ai/v1",
         "toolCalling": true,
         "vision": true,
