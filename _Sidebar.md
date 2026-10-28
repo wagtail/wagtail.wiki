@@ -14,6 +14,7 @@ Teams
   - [[UI team]]
   - [[Security team]]
   - [[Packaging team]]
+  - [[Internationalization team]]
   - [[Developer relations team]]
 
 How To
