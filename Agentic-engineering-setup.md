@@ -37,9 +37,9 @@ Here is an example with [TensorX models](https://tensorx.ai/models/), which pi d
           }
         },
         {
-          "id": "z-ai/glm-5.3",
-          "name": "GLM 5.3",
-          "input": ["text"],
+          "id": "moonshotai/kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "input": ["text", "image"],
           "contextWindow": 1048576,
           "maxTokens": 32768,
           "reasoning": true,
@@ -52,9 +52,9 @@ Here is an example with [TensorX models](https://tensorx.ai/models/), which pi d
             "max": "max"
           },
           "cost": {
-            "input": 1.75,
-            "output": 4.5,
-            "cacheRead": 0.44,
+            "input": 3,
+            "output": 15,
+            "cacheRead": 0.75,
             "cacheWrite": 0
           }
         }
@@ -141,15 +141,15 @@ VS Code does not auto-detect models, so we need to specificy the exact configura
         "maxOutputTokens": 16384
       },
       {
-        "id": "z-ai/glm-5.3",
-        "name": "GLM 5.3",
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
         "url": "https://api.tensorx.ai/v1",
         "toolCalling": true,
         "vision": true,
         "thinking": true,
         "supportsReasoningEffort": ["low", "high", "max"],
         "maxInputTokens": 1048576,
-        "maxOutputTokens": 16384
+        "maxOutputTokens": 32768
       }
     ]
   }
